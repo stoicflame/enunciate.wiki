@@ -6,7 +6,7 @@
 * [[I just want Enunciate to generate the documentation. I don't want Enunciate to compile and build the project.|Documentation Only]]
 * [[I've got a WSDL I need to conform to. Does Enunciate support contract-first development?|Contract First Development]]
 * [[How do I tell Enunciate to ignore a class as part of the public API? How can I mark a class as transient?|Excluding Classes]]
-* [[How do I use Maven to deploy an Enunciate-generated client-side artifact?|Client Side Artifacts and Maven]]
+* [[How do I use Maven to deploy an Enunciate-generated client-side artifact?|Maven Client Side Artifacts]]
 * [[How do I avoid the OutOfMemoryError when compiling GWT?|OutOfMemoryError and GWT]]
 * [[What if I'm not using JAX-RS? Can I still leverage Enunciate's documentation capabilities?|No JAX]]
 * [[Why does the documentation say my result type is "unknown" or "custom"?|Custom Output Type]]
