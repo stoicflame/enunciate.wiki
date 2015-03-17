@@ -1,1 +1,1 @@
-&copy 2015 Web Cohesion
+&copy; 2015 Web Cohesion
