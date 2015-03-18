@@ -52,7 +52,7 @@ Then, for the `SocialGroupService`, we will use an HTTP `GET` to access the `rea
 
 Because we're returning objects from a few of our REST API calls, we need to also apply the `@XmlRootElement` annotation so that JAXB will know how to write out the root of our XML tree.
 
-So, we've got our domain defined along with some services that operate on the domain. The source code structure looks like this:
+So, we've got our domain defined along with some services that operate on the domain. The source code structure looks like the following (you can see and browse it [here](https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step1)):
 
 ```
 src
@@ -63,27 +63,27 @@ src
       |
       |--api
       |  |
-      |  |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step1/com/ifyouwannabecool/api/ExclusiveGroupException.java">ExclusiveGroupException.java</a>
-      |  |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step1/com/ifyouwannabecool/api/SocialGroupService.java">SocialGroupService.java</a>
-      |  |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step1/com/ifyouwannabecool/api/PermissionDeniedException.java">PermissionDeniedException.java</a>
-      |  |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step1/com/ifyouwannabecool/api/PersonaService.java">PersonaService.java</a>
+      |  |--ExclusiveGroupException.java
+      |  |--SocialGroupService.java
+      |  |--PermissionDeniedException.java
+      |  |--PersonaService.java
       |
       |--domain
       |  |
       |  |--link
       |  |  |
-      |  |  |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step1/com/ifyouwannabecool/domain/link/Link.java">Link.java</a>
-      |  |  |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step1/com/ifyouwannabecool/domain/link/SocialGroup.java">SocialGroup.java</a>
+      |  |  |--Link.java
+      |  |  |--SocialGroup.java
       |  |
       |  |--persona
       |     |
-      |     |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step1/com/ifyouwannabecool/domain/persona/Name.java">Name.java</a>
-      |     |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step1/com/ifyouwannabecool/domain/persona/Persona.java">Persona.java</a>
+      |     |--Name.java
+      |     |--Persona.java
       |
       |--impl
          |
-         |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step1/com/ifyouwannabecool/impl/SocialGroupServiceImpl.java">SocialGroupServiceImpl.java</a>
-         |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step1/com/ifyouwannabecool/impl/PersonaServiceImpl.java">PersonaServiceImpl.java</a>
+         |--SocialGroupServiceImpl.java
+         |--PersonaServiceImpl.java
 ```
 
 <a name="step2"/>
@@ -124,42 +124,45 @@ Oh, and of course the endpoints are deployed as described in the documentation.
 
 ## Step 4: Iterate
 
-Even with no extra options or decorations, Enunciate does a pretty good job publishing your API. But there's so much more you can do with only a minimal amount of effort! Let's give our classes some extra love, then we'll talk about what we did:
+Even with no extra options or decorations, Enunciate does a pretty good job publishing your API. But there's so much more you can do with only a minimal amount of effort! Let's give our classes some extra love, then we'll talk about what we did.
+
+You can see and browse this source code [here](https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step4).
 
 ```
 src
 |
-|--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step4/enunciate.xml">enunciate.xml</a>
-|--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step4/LICENSE.txt">LICENSE.txt</a>
+|--enunciate.xml
+|--LICENSE.txt
 |--com
    |
    |--ifyouwannabecool
       |
       |--api
       |  |
-      |  |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step4/com/ifyouwannabecool/api/ExclusiveGroupException.java">ExclusiveGroupException.java</a>
-      |  |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step4/com/ifyouwannabecool/api/SocialGroupService.java">SocialGroupService.java</a>
-      |  |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step4/com/ifyouwannabecool/api/PermissionDeniedException.java">PermissionDeniedException.java</a>
-      |  |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step4/com/ifyouwannabecool/api/PersonaService.java">PersonaService.java</a>
-      |  |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step4/com/ifyouwannabecool/api/package-info.java">package-info.java</a>      |
+      |  |--ExclusiveGroupException.java
+      |  |--SocialGroupService.java
+      |  |--PermissionDeniedException.java
+      |  |--PersonaService.java
+      |  |--package-info.java
       |--domain
       |  |
       |  |--link
       |  |  |
-      |  |  |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step4/com/ifyouwannabecool/domain/link/Link.java">Link.java</a>
-      |  |  |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step4/com/ifyouwannabecool/domain/link/SocialGroup.java">SocialGroup.java</a>
-      |  |  |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step4/com/ifyouwannabecool/domain/link/package-info.java">package-info.java</a>
+      |  |  |--Link.java
+      |  |  |--SocialGroup.java
+      |  |  |--package-info.java
       |  |
       |  |--persona
       |     |
-      |     |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step4/com/ifyouwannabecool/domain/persona/Name.java">Name.java</a>
-      |     |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step4/com/ifyouwannabecool/domain/persona/Persona.java">Persona.java</a>
-      |     |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step4/com/ifyouwannabecool/domain/persona/package-info.java">package-info.java</a>      |
+      |     |--Name.java
+      |     |--Persona.java
+      |     |--package-info.java
+      |
       |--impl
          |
-         |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step4/com/ifyouwannabecool/impl/SocialGroupServiceImpl.java">SocialGroupServiceImpl.java</a>
-         |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step4/com/ifyouwannabecool/impl/PersonaServiceImpl.java">PersonaServiceImpl.java</a>
-         |--<a href="https://github.com/stoicflame/enunciate/blob/master/src/samples/wannabecool/step4/com/ifyouwannabecool/impl/package-info.java">package-info.java</a>
+         |--SocialGroupServiceImpl.java
+         |--PersonaServiceImpl.java
+         |--package-info.java
 ```
 
 
