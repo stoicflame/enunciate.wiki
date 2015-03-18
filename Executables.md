@@ -73,6 +73,7 @@ groupId|artifactId|use with plugin
 Note the following configuration parameters for each Maven plugin:
 
 parameter|type|description
+---------|----|-----------
 configFile|File|The enunciate configuration file.
 generateDir|File|The directory to use for the "generate" step. The default is "${project.build.directory}/enunciate-generate" to make it available for IDEs.
 compileDir|File|The directory to use for the "compile" step.
