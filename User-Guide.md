@@ -46,7 +46,6 @@ There is a "base" set of modules that you will likely always want enabled. The "
 
 ### Base Modules
 
-* [[`basic-app`|Module Basic App]]: Assembles a basic J2EE web application (war).
 * [[`c`|Module C]]: Generates the C/C++ client libraries.
 * [[`csharp`|Module C Sharp]]: Generates the C# client libraries.
 * [[`docs`|Module Docs]]: Generates the API documentation.
