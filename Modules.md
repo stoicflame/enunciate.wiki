@@ -24,6 +24,7 @@ There is a "base" set of modules that you will likely always want enabled. The "
 * [[`amf`|Module AMF]]: Builds the AMF endpoints (and ActionScript client libraries for Flex developers) used to access the API via [AMF](http://en.wikipedia.org/wiki/Action_Message_Format). It also compiles the configured Flex applications.
 * [[`cxf`|Module CXF]]: Support for using [CXF](http://cxf.apache.org/) as the SOAP and JAX-RS engine.
 * [[`gwt`|Module GWT]]: Support for [GWT](http://www.gwtproject.org/) client libraries and JSON overlays. It also compiles the configured GWT applications.
+* [[`ruby`|Module Ruby]]: Generates the Ruby client libraries.
 * [[`spring-app`|Module Spring App]]: Enables the API to run in a [Spring](http://spring.io/) container so as to be able to take advantage of things like dependency injection and AOP.
 * [[`swagger`|Module Swagger]]: Builds the [Swagger UI](http://swagger.io/) for the project.
 
