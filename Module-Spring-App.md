@@ -1,72 +1,91 @@
-# GWT Module
+# Spring App Module
 
-The GWT deployment module generates the server-side and client-side libraries used to support a GWT RPC API. There is also support for invoking the GWTCompiler to compile a set a GWT applications that can be included in the generated Enunciate web application.
+The spring app deployment module produces the configuration files and application extensions needed to apply the [Spring container](http://spring.io/) to the Web service application.
 
 ## Configuration
 
-The GWT module is configured by the `gwt` element under the `modules` element of the enunciate configuration file. The `gwt` element supports the following attributes:
+The Spring App module is configured by the `spring-app` element under the `modules` element of the enunciate configuration file. The `spring-app` element supports the following attributes:
 
 attribute|description
 ---------|-----------
-`rpcModuleName`|The "rpcModuleName" attribute must be supplied. The RPC module name will also be used to determine the layout of the created module. The module name must be of the form "com.mycompany.MyModuleName". In this example, "com.mycompany" will be the module namespace and all client code will be generated into a package named of the form [module namespace].client (e.g. "com.mycompany.client"). By default, in order to provide a sensible mapping from service code to GWT client-side code, all service endpoints, faults, and JAXB beans must exist in a package that matches the module namespace, or a subpackage thereof. Use the "enforceNamespaceConformance" attribute to loosen this requirement.
-`enforceNamespaceConformance`|The "enforceNamespaceConformance" attribute allows you to lift the requirement that all classes must exist in a package that matches the module namespace. If this is set to "false", the classes that do not match the module namespace will be subpackaged by the client namespace. NOTE: You may not like this because the package mapping might be ugly. For example, if your module namespace is "com.mycompany" and you have a class "org.othercompany.OtherClass", it will be mapped to a client-side GWT class named "com.mycompany.client.org.othercompany.OtherClass".
-`label`|The "label" attribute is used to determine the name of the client-side artifact files. The default is the Enunciate project label.
-`clientJarName`|The "clientJarName" attribute specifies the name of the client-side jar file that is to be created. If no jar name is specified, the name will be calculated from the enunciate label, or a default will be supplied.
-`clientJarDownloadable`|The "clientJarDownloadable" attribute specifies whether the GWT client-side jar should be included as a download. Default: false.
-`gwtHome`|The "gwtHome" attribute specifies the filesystem path to the Google Web Toolkit home directory.
-`gwtCompilerClass`|The "gwtCompilerClass" attribute specifies the FQN of the GWTCompiler. Default: "com.google.gwt.dev.GWTCompiler".
-`enforceNoFieldAccessors`|The "enforceNoFieldAccessors" attribute specifies whether to enforce that a field accessor cannot be used for GWT mapping. Note: whether this option is enabled or disabled, there currently MUST be a getter and setter for each accessor. This option only disables the compile-time validation check.
-`useWrappedServices`|The "useWrappedServices" attribute specifies whether to use wrapped GWT client services. This is an artifact from when GWT 1.4 was supported and the generic types were unavailable. Default: false
-`disableCompile`|The "disableCompile" attribute prevents Enunciate from compiling its generated client source files.
+`contextLoaderListenerClass`|The "contextLoaderListenerClass" attribute specifies that FQN of the class to use as the Spring context loader listener. The default is "org.springframework.web.context.ContextLoaderListener".
+`applicationContextFilename`|The "applicationContextFilename" attribute specifies the name of the Enunciate-generated application context file. The default is "applicationContext.xml".
+`contextConfigLocation`|The "contextConfigLocation" attribute specifies the value of the contextConfigLocation init parameter supplied to the Spring ContextLoaderListener. The default is "/WEB-INF/" + applicationContextFilename.
+`springVersion`|The "springVersion" attribute specifies the spring version to use. If not set, an attempt will be made to autodetect it.
+
 
 ### Elements
 
-#### `war`
+#### `springImport`
 
-The "war" element under the "gwt" element is used to configure the webapp that will host the GWT endpoints and GWT applications. It supports the following attributes:
+The "springImport" element is used to specify a spring configuration file that will be imported by the main spring servlet config. It supports the following attributes:
 
-* The "gwtSubcontext" attribute is the subcontext at which the gwt endpoints will be mounted. Default: "/gwt/".
-* The "gwtAppDir" attribute is the directory in the war to which the gwt applications will be put. The default is the root of the war.
+* The "file" attribute specifies the spring import file on the filesystem. It will be copied to the WEB-INF directory.
+* The "uri" attribute specifies the URI to the spring import file. The URI will not be resolved at compile-time, nor will anything be copied to the WEB-INF directory. The value of this attribute will be used to reference the spring import file in the main config file. This attribute is useful to specify an import file on the classpath, e.g. "classpath:com/myco/spring/config.xml".
 
-#### `facets`
+One use of specifying spring a import file is to wrap your endpoints with spring interceptors. This can be done by simply declaring a bean that is an instance of your endpoint class, which can be advised as needed.
 
-Facet configuration for the module. See [[Facets]].
+It's important to note that the type on which the bean context will be searched is the type of the endpoint interface, and then only if it exists. If there are more than one beans that are assignable to the endpoint interface, the bean that is named the name of the service will be used. Otherwise, the deployment of your endpoint will fail.
 
-#### `app`
+The same procedure can be used to specify the beans to use as REST endpoints. In this case, the bean context will be searched for each REST interface that the endpoint implements. If there is a bean that implements that interface, it will used instead of the default implementation. If there is more than one, the bean that is named the same as the REST endpoint will be used.
 
-The GWT module supports the development of GWT AJAX apps. Each app is comprised of a set of GWT modules that will be compiled into JavaScript. The "app" element supports the folowing attributes:
+There also exists a mechanism to add certain AOP interceptors to all service endpoint beans. Such interceptors are referred to as "global service interceptors." This can be done by using the "globalServiceInterceptor" element (see below), or by simply creating an interceptor that implements org.codehaus.enunciate.modules.spring_app.EnunciateServiceAdvice or org.codehaus.enunciate.modules.spring_app.EnunciateServiceAdvisor and declaring it in your imported spring beans file.
 
-* The "name" attribute is the name of the GWT app. Each app will be deployed into a subdirectory that matches its name. By default, the name of the application is the empty string (""). This means that the application will be deployed into the root directory.
-* The "srcDir" attribute specifies the source directory for the application. This attribute is required.
-* The "javascriptStyle" attribute specified the JavaScript style that is to be applied by the GWTCompiler. Valid values are "OBF", "PRETTY", and "DETAILED". The default value is "OBF".
+Each global interceptor has an order. The default order is 0 (zero). If a global service interceptor implements org.springframework.core.Ordered, the order will be respected. As global service interceptors are added, it will be assigned a position in the chain according to it's order. Interceptors of the same order will be ordered together according to their position in the config file, with priority to those declared by the "globalServiceInterceptor" element, then to instances of org.codehaus.enunciate.modules.spring_app.EnunciateServiceAdvice, then to instances of org.codehaus.enunciate.modules.spring_app.EnunciateServiceAdvisor.
 
-Each "app" element may contain an arbitrary number of "module" child elements that specify the modules that are included in the app. The "module" element supports the following attributes:
+For more information on spring bean configuration and interceptor advice, see the spring reference documentation.
 
-* The "name" attribute specifies the name of the module. This is usually of the form "com.mycompany.MyModule" and it always has a corresponding ".gwt.xml" module file.
-* The "shellPage" attribute specifies the (usually HTML) page to open when invoking the shell for this module (used to generate the shell script). By default, the shell page is the [moduleId].html, where [moduleId] is the (short, unqualified) name of the module.
+#### `globalServiceInterceptor`
 
-#### `gwtCompileJVMArg`
+The "globalServiceInterceptor" element is used to specify a Spring interceptor (instance of org.aopalliance.aop.Advice or org.springframework.aop.Advisor) that is to be injected on all service endpoint beans.
 
-The "gwtCompileJVMArg" element is used to specify additional JVM parameters that will be used when invoking GWTCompile. It supports a single "value" attribute.
+* The "interceptorClass" attribute specified the class of the interceptor.
+* The "beanName" attribute specifies the bean name of the interceptor.
 
-#### `gwtCompilerArg`
+#### `handlerInterceptor`
 
-The "gwtCompilerArg" element is used to specify additional arguments that will be psssed to the GWT compiler. It supports a single "value" attribute.
+The "handlerInterceptor" element is used to specify a Spring interceptor (instance of org.springframework.web.servlet.HandlerInterceptor) that is to be injected on the handler mapping.
+
+* The "interceptorClass" attribute specifies the class of the interceptor.
+* The "beanName" attribute specifies the bean name of the interceptor.
+
+For more information on spring bean configuration and interceptor advice, see the spring reference documentation.
+
+#### `handlerMapping`
+
+The "handlerMapping" element is used to specify a custom Spring handler mapping.
+
+* The "pattern" attribute specifies the pattern that maps to the handler.
+* The "beanName" attribute specifies the bean name of the handler.
+
+For more information on spring handler mappings, see the spring reference documentation.
 
 ## Example Configuraiton
 
-As an example, consider the following configuration:
+The following example shows the structure of the configuration elements for this module. Note that this shows only the structure. Some configuration elements don't make sense when used together.
 
 ```xml
 <enunciate>
   <modules>
-    <gwt disabled="false" rpcModuleName="com.mycompany.MyGWTRPCModule"
-       gwtHome="/home/myusername/tools/gwt-linux-1.5.2">
-       <app srcDir="src/main/mainapp">
-         <module name="com.mycompany.apps.main.MyRootModule"/>
-         <module name="com.mycompany.apps.main.MyModuleTwo"/>
-       </app>
-     </gwt>
-   </modules>
- </enunciate>
+    <spring-app contextLoaderListenerClass="..."
+      applicationContextFilename="..." contextConfigLocation="..."
+      springVersion="...">
+      <springImport file="..." uri="..."/>
+      <springImport file="..." uri="..."/>
+      ...
+
+      <globalServiceInterceptor interceptorClass="..." beanName="..."/>
+      <globalServiceInterceptor interceptorClass="..." beanName="..."/>
+      ...
+
+      <handlerInterceptor interceptorClass="..." beanName="..."/>
+      <handlerInterceptor interceptorClass="..." beanName="..."/>
+      ...
+
+      <handlerMapping pattern="..." beanName="..."/>
+      <handlerMapping pattern="..." beanName="..."/>
+      ...
+    </spring-app>
+  </modules>
+</enunciate>
 ```
