@@ -34,7 +34,7 @@ them in the `target/docs` directory.
             <configuration>
 
               <!-- the directory where to put the docs -->
-              <docsDir>${project.build.directory}/docs<docsDir>
+              <docsDir>${project.build.directory}/docs</docsDir>
 
             </configuration>
           </execution>
