@@ -250,4 +250,4 @@ E[artifactId]|destination|Export the artifact identified by [artifactId] to the 
 
 ## Programmatic Interface
 
-The programmatic entry point is `org.codehaus.enunciate.main.Enunciate`. Just instantiate one of these, configure it as needed, and call `execute()``. Refer to the Javadocs and source code for more information.
+The programmatic entry point is `org.codehaus.enunciate.main.Enunciate`. Just instantiate one of these, configure it as needed, and call `execute()`. Refer to the Javadocs and source code for more information.
