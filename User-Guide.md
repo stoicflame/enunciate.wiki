@@ -32,7 +32,7 @@ The generate step is the most intensive and important step in the Enunciate proc
 
 #### Validation
 
-Once established, the model is then validate. There is a default "core" set of validation rules, and each module optionally carries with it a set of additional validation rules. Validation rules include specification violations, interoperability constraints, and unsupported API definitions. Note, therefore, that it is at this step that interoperability and API clarity is enforced. Validation errors and warnings are accumulated and presented to the user before halting the engine. In the case of only warnings, the engine will not be halted.
+Once established, the model is then validated. There is a default "core" set of validation rules, and each module optionally carries with it a set of additional validation rules. Validation rules include specification violations, interoperability constraints, and unsupported API definitions. Note, therefore, that it is at this step that interoperability and API clarity is enforced. Validation errors and warnings are accumulated and presented to the user before halting the engine. In the case of only warnings, the engine will not be halted.
 
 <a name="modules"/>
 
