@@ -12,6 +12,7 @@
 * [[User Guide]]
 * [[Modules]]
 * [Source](https://github.com/stoicflame/enunciate)
+* [[FAQ]]
 
 --------------
 
