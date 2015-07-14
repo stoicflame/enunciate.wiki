@@ -15,6 +15,7 @@ attribute|description
 `includeDefaultDownloads`|The "includeDefaultDownloads" is a boolean attribute specifying whether the default downloads should be included. The default is "true".
 `includeExampleXml`|The "includeExampleXml" is a boolean attribute specifying whether example XML should be included. The default is "true".
 `includeExampleJson`|The "includeExampleJson" is a boolean attribute specifying whether example JSON should be included. The default is "true" if jackson-xc is on the classpath and "false" otherwise.
+`includeDeprecatedFieldsInExample`|The "includeDeprecatedFieldsInExample" is a boolean attribute specyfing whether deprecated fields should be included in the examples controlled by "includeExampleXml" and "includeExampleJson". The default is "true".
 `css`|The "css" attribute is used to specify the file to be used as the cascading stylesheet for the HTML. If one isn't supplied, a default will be provided.
 `indexPageName`|The "indexPageName" attribute is used to specify the name of the generated index page. Default: "index.html"
 `xslt`|The "xslt" attribute specifies the file that is the XML Stylesheet Transform that will be applied to the documentation XML to generate the HTML docs. If no XSLT is specified, the freemarker XML processing template will be used to process the XML.
