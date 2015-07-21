@@ -9,7 +9,7 @@ Development is currently active on Enunciate 2.0, which will (among other things
 
 ### Current Version
 
-[Enunciate 2.0 Milestone 1]()
+[Enunciate 2.0 Milestone 1](https://github.com/stoicflame/enunciate/releases/tag/v2.0.0-M.1)
 
 ### Roadmap
 
