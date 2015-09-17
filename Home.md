@@ -7,8 +7,6 @@ Enunciate is an engine for enhancing your Java Web service API. It's simple: you
 
 Note that the runtime of your application isn't affected. Enunciate is primarily a build-time tool; it's intent is to "get out of the way" so the underlying Web service framework can do its job processing your Web service requests.
 
-### [[Enunciate 2]] :left_right_arrow: [[Enunciate 1]]
-
 ### Use Cases
 
 Consider some of these successful applications of Enunciate:
@@ -20,10 +18,8 @@ Consider some of these successful applications of Enunciate:
 
 To start, select which version of Enunciate you want to use:
 
-* Enunciate 1.x is currently available as a full release, but it currently only works on Java version 7 and older.
-* Enunciate 2.x is available as a pre-release and works with Java version 6 and newer (including Java 8). It is anticipated that Enunciate version 2.0.0 will be cut in the next few weeks.
-
-<p align="center">[[Enunciate 2]] :left_right_arrow: [[Enunciate 1]]</p>
+* [[Enunciate 1.x|Enunciate 1]] is currently available as a full release, but it currently only works on Java version 7 and older.
+* [[Enunciate 2.x|Enunciate 2]] is available as a pre-release and works with Java version 6 and newer (including Java 8). It is anticipated that Enunciate version 2.0.0 will be cut in the next few weeks.
 
 If you are migrating from Enunciate 1 to Enunciate 2, take note of the [[Migration Guide]].
 
