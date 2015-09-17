@@ -1,3 +1,5 @@
+**Note: The following is applicable to Enunciate 2. For Enunciate 1.x executables, see [[User Guide (Version 1)]].**
+
 Welcome to the Enunciate user guide.
 
 ## The Enunciate Engine

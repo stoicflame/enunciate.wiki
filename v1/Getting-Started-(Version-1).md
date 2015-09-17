@@ -1,3 +1,5 @@
+**Note: The following is applicable to Enunciate 1.x. For getting started with Enunciate 2, see [Getting Started](https://github.com/stoicflame/enunciate-sample).**
+
 This getting started guide will attempt to walk through a mock example of Web service development, without trying to hide the complexities of deployment descriptors, dependencies, configuration, and packaging. Of course, some attempt to be concise needs to be made, but at least you'll get the idea of the full development effort. And you'll see more than just "Hello, World".
 
 We'll be writing a mock social networking app. For this tutorial, the name of our social networking app is *IfYouWannaBeCool.com*.

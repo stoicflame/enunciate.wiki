@@ -2,7 +2,7 @@
 
 Enunciate 1.0 is currently deprecated.
 
-Development is currently active on Enunciate 2.0, which will (among other things) include:
+Development is currently active on [[Enunciate 2.0|Enunciate 2]], which will (among other things) include:
 
 * Support for Java 8
 * Native, first-class support for JSON via [Jackson](https://github.com/FasterXML/jackson) annotations.

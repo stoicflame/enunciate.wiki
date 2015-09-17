@@ -1,3 +1,5 @@
+**Note: The following is only applicable to Enunciate 1.x. Enunciate 2 no longer deals with deployment descriptors or building a war.**
+
 # Webapp Configuration
 
 This `webapp` configuration element is used to customize the way the application is compiled, built, and assembled. It provides hooks for customizing the web.xml file, for customizing the classes and resources that get included into the web application, and for adding additional files and resources to the application.

@@ -1,3 +1,5 @@
+**Note: The following is applicable to Enunciate 1.x. For Enunciate 2 modules, see [[Modules]].**
+
 The work of Enunciate is divided into modules. Modules can be thought of as loosely coupled, loosely-interdependant extensions to the Enunciate engine. Each module has a specific set of work to perform. For example, the XML module generates the IDL and schemas for the API, the Java client module generates the Java client libraries, etc. Since each module has a specific set of work to do, each module has also a separate set of configuration options.
 
 The modules that are to be included in the Enunciate mechanism are discovered at runtime using the [Java Service Loader](http://docs.oracle.com/javase/7/docs/api/java/util/ServiceLoader.html).

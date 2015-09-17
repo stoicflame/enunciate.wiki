@@ -1,3 +1,5 @@
+**Note: The following is applicable to Enunciate 2. For Enunciate 1.x artifacts, see [[Artifacts (Version 1)]].**
+
 # Artifacts
 
 When the Enunciate engine is invoked, it generates a set of artifacts. The following is a list of known artifacts that Enunciate generates. Each artifact is associated with a module that makes the artifacts available. Note that if the module is disabled, the associated artifacts will not be available.

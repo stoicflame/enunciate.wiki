@@ -1,3 +1,5 @@
+**Note: The following is applicable to Enunciate 2. For Enunciate 1.x custom modules, see [[Custom Modules (Version 1)]].**
+
 # Custom Modules
 
 An Enunciate module is simply a class that implements `com.webcohesion.enunciate.module.EnunciateModule`.  If you're writing you're own module, you may want to start by extending `BasicEnunicateModule` or `BasicGeneratingModule`.

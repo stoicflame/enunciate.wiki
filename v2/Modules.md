@@ -1,3 +1,5 @@
+**Note: The following is applicable to Enunciate 2. For Enunciate 1.x modules, see [[Modules (Version 1)]].**
+
 # Modules
 
 The work of Enunciate is divided into modules. Modules are loosely coupled, loosely-interdependant extensions to the Enunciate engine. Each module has a specific set of work to perform. For example, the IDL module generates the IDL and schemas for the API, the Java XML client module generates the Java XML client libraries, etc. Since each module has a specific set of work to do, each module has also a separate set of configuration options.

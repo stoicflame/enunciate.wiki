@@ -1,3 +1,5 @@
+**Note: The following is applicable to Enunciate 2. For Enunciate 1.x executables, see [[Executables (Version 1)]].**
+
 # Invoking Enunciate
 
 Enunciate can be invoked in a variety of different ways:

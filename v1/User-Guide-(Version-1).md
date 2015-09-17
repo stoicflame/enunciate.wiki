@@ -1,3 +1,5 @@
+**Note: The following is applicable to Enunciate 1.x. For the Enunciate 2 user guide, see [[User Guide]].**
+
 The Enunciate engine can be invoked through a number of different ways, including via the command line, Ant, Maven, or programmatically. For more information on how to invoke Enunciate, see [[Executables|Executables (Version 1)]].
 
 When the engine is invoked, the [configuration](#config) is loaded and queried for the set of modules that will handle the work of enunciating the API. The modules are ordered and initialized, then the engine steps through its run phase. At the end of its run phase, each module is closed and the artifacts are exported as needed.
