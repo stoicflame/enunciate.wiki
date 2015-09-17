@@ -9,7 +9,7 @@ artifact id|module|description
 `java.json.client.library`|[[java-json-client|Module Java JSON Client]]|The Java client library for JSON.
 `c.xml.client.library`|[[c|Module C XML]]|The C/C++ client library for XML.
 `objc.xml.client.library`|[[obj-c|Module Obj C XML]]|The Objective C client library for XML.
-`ruby.json.client.library`|[[ruby|Module Ruby XML]]|The Ruby client library for JSON.
+`ruby.json.client.library`|[[ruby|Module Ruby JSON]]|The Ruby client library for JSON.
 `csharp.xml.client.library`|[[csharp|Module C Sharp XML]]||The C# client library for XML.
 `php.json.client.library`|[[php|Module PHP JSON]]|The PHP client library for JSON.
 `php.xml.client.library`|[[php|Module PHP XML]]|The PHP client library.
