@@ -1,0 +1,97 @@
+Welcome to the Enunciate user guide.
+
+## The Enunciate Engine
+
+Enunciate can be considered like a Java compiler that produces Web service tools and documentation instead of bytecode. Enunciate is invoked with a classpath, a sourcepath, and a set of source files that is passed to the [`javac` tool](http://docs.oracle.com/javase/7/docs/technotes/guides/javac/), which Enunciate uses to get its work done. Before the `javac` tool is invoked, the classpath, sourcepath, and source files are scanned to discover a list of elements that are interesting to the various Enunciate modules. This list of elements is made available to each module, which processes the list according to its function.
+
+For more information about how the list of API elements can be filtered, see [Configuration](#config) below.
+
+## Enunciate Modules
+
+The work of Enunciate is divided into modules. Modules are loosely coupled, loosely-interdependant extensions to the Enunciate engine. Each module has a specific set of work to perform, and each module can be separately configured (including disabled) in the Enunciate configuration file.
+
+See [[Modules]] for more information about Enunciate modules, including information about specific modules and how to write a custom Enunciate module.
+
+
+<a name="config"/>
+
+## Configuration
+
+Configuration for the Enunciate engine (including any of its modules) is done in a single XML file that conforms to [this schema](https://enunciate.webcohesion.com/schemas/enunciate-2.0.0-M.5.xsd). The configuration is defined by a top-level `<enunciate>` element. Here are some of the more interesting attributes applicable to this element:
+
+attribute|description
+---------|-----------
+`slug`|The "slug" attribute of the root element specifies a unique identifier for your Enunciate project. A slug is useful because it is what often determines the names of some of the Enunciate-generated artifacts. For example, the names of your client-side libraries will be based on the slug. The default slug is "api". For Maven users, the default slug is the project artifact id.
+`version`|The "version" attribute specifies a version for the API. A version is often useful to clients who need to know whether they're on the latest version of the API, or using the latest version of an Enunciate-generated client. For Maven users, the default version is the project version.
+
+The `<enunciate>` element also is configured with the following child elements. Note that not all configuration elements are listed here, but may be documented in other places like the [[FAQ]].
+
+#### `title`
+
+A title for your project. For Maven users, the default title is the project name.
+
+#### `description`
+
+A description for your project. For Maven users, the default title is the project description.
+
+#### `copyright`
+
+A copyright for the documentation and generated code.
+
+#### `terms`
+
+The terms of use that govern the use of the API being documented.
+
+#### `code-license`
+
+The license that governs the use of the generated code libraries.
+
+#### `api-license`
+
+The license that governs the use of the API being documented. For Maven users, the default license is the license provided in the `pom`.
+
+#### `contact`
+
+Information about how to contact someone about using the documented API. For Maven users, the default contact list is the list of contributors provided in the `pom`.
+
+#### `application`
+
+Information about the application that hosts the documented API. This is mostly used to configure a "base URI" for the API that can be used by the documentation and client-side code.
+
+#### `api-classes`
+
+The `api-classes` element can be used to filter the list of elements that is provided to the Enunciate engine. For more information, see [[Excluding Classes]].
+
+```xml
+<enunciate ...>
+  ...
+  <api-classes>
+    <exclude pattern="com.mycompany.hide.**"/>
+    <exclude pattern="com.mycompany.api.MyClass"/>
+  </api-classes>
+  ...
+</enunciate>
+```
+
+#### `facets`
+
+The `facets` element is used to configure how API facets are to be used in the project, such as to exclude certain API components from the generated documentation and client-side code. For more information, see [[Facets]].
+
+```xml
+<enunciate>
+  ...
+  <facets>
+    <include name="Public"/>
+    <exclude name="Admin"/>
+  </facets>
+  ...
+</enunciate>
+```
+
+#### `namespaces`
+
+The `namespaces` element is used to define the prefixes for your namespaces. For more information, see [[Custom Namespace Prefixes]].
+
+#### `modules`
+
+The `modules` element contains the configuration of each module. For more information, see [[Modules]].

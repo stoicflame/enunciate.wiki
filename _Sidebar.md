@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Getting Started]]
+* [Getting Started](https://github.com/stoicflame/enunciate-sample)
 * [Download](https://github.com/stoicflame/enunciate/releases)
 * [Issues](https://github.com/stoicflame/enunciate/issues)
 * [[Support]]

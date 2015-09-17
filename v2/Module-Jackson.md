@@ -1,0 +1,12 @@
+# Jackson Module
+
+The Jackson module processes all the Java data types that can be (de)serialized to/from XML using Jackson 2. The Jackson module creates the model that is used to generate all the JSON-based documentation for the API.
+
+## Configuration
+
+The configuration for the Jackson module is specified by the `jackson` element under the `modules` element in the Enunciate configuration file. The following attributes are supported on the `jackson` element:
+
+attribute|description
+---------|-----------
+`honorJaxb`|Jackson has support for JAXB annotations. This attribute dictates whether JAXB annotations will be honored when modeling the JSON data types. By default, JAXB annotations will be honored only if the Jackson JAXB support classes are found on the classpath.
+`datatype-detection`|The "datatype-detection" dictates how the module is to detect data types for the API. The valid values are "passive" (data types will only be detected when other modules and services explicitly depend on the data types), "aggressive" (data types will be detected aggressively, by scanning the entire classpath), and "local" (data types will be detected only from among those in the source code of the current invocation context). Default is "passive".
