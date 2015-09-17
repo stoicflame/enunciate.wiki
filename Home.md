@@ -7,9 +7,9 @@ Enunciate is an engine for enhancing your Java Web service API. It's simple: you
 
 Note that the runtime of your application isn't affected. Enunciate is primarily a build-time tool; it's intent is to "get out of the way" so the underlying Web service framework can do its job processing your Web service requests.
 
-<a href="Enunciate 2"><button>Enunciate 2</button></a>
+### [[Enunciate 2]]
 
-<a href="Enunciate 1"><button>Enunciate 1</button></a>
+### [[Enunciate 1]]
 
 ### Use Cases
 
