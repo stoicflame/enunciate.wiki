@@ -133,7 +133,7 @@ Here's a table of the additional attributes:
 attribute|description|required
 ---------|-----------|--------
 basedir|The base directory to scan for the source files to Enunciate.|Yes
-buildDir|File|The directory where Enunciate will do it's work and put its output.|Yes
+buildDir|The directory where Enunciate will do it's work and put its output.|Yes
 configFile|The Enunciate configuration file to use.|No
 classpathRef|The reference to the classpath to use to Enunciate (used to find modules, invoke Javac, and copy jars for building the war).|No; Defaults to the system classpath
 javacSourceVersion|String|javac -source version parameter
