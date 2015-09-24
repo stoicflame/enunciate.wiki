@@ -132,9 +132,9 @@ Here's a table of the additional attributes:
 
 attribute|description|required
 ---------|-----------|--------
-dir|The base directory to scan for the source files to Enunciate.|No
+basedir|The base directory to scan for the source files to Enunciate.|Yes
+buildDir|File|The directory where Enunciate will do it's work and put its output.|Yes
 configFile|The Enunciate configuration file to use.|No
-buildDir|File|The directory where Enunciate will put its output.
 classpathRef|The reference to the classpath to use to Enunciate (used to find modules, invoke Javac, and copy jars for building the war).|No; Defaults to the system classpath
 javacSourceVersion|String|javac -source version parameter
 javacTargetVersion|String|javac -target version parameter
@@ -166,11 +166,10 @@ The following example exports the documentation to "${docs.dir}", assuming "${en
   <classpath refid="enunciate.classpath"/>
 </taskdef>
 
-<enunciate basedir="src/main/java">
+<enunciate basedir="src/main/java" buildDir="${enunciate.working.dir}">
   <include name="**/*.java"/>
   <classpath refid="enunciate.classpath"/>
   <export artifactId="docs" destination="${docs.dir}"/>
-  <javacArgument argument="-g"/>
 </enunciate>
 ```
 
