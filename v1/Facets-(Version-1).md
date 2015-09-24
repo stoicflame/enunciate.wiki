@@ -1,4 +1,4 @@
-**Note: The following applies to Enunciate version 1.x. For applying a custom skin to Enunciate 2, see [[Facets]]**
+**Note: The following applies to Enunciate version 1.x. For using Facets in Enunciate 2, see [[Facets]]**
 
 # Enunciate Facets
 
