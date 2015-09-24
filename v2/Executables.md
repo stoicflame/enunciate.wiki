@@ -136,8 +136,8 @@ basedir|The base directory to scan for the source files to Enunciate.|Yes
 buildDir|The directory where Enunciate will do it's work and put its output.|Yes
 configFile|The Enunciate configuration file to use.|No
 classpathRef|The reference to the classpath to use to Enunciate (used to find modules, invoke Javac, and copy jars for building the war).|No; Defaults to the system classpath
-javacSourceVersion|String|javac -source version parameter
-javacTargetVersion|String|javac -target version parameter
+javacSourceVersion|javac -source version parameter|No
+javacTargetVersion|javac -target version parameter|No
 compileDebugInfo|Whether to compile with debug info.|No; defaults to true.
 verbose|Whether to print verbose output.|No
 debug|Whether to print very verbose (debug-level) output.|No
