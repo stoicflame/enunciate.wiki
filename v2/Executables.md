@@ -29,7 +29,7 @@ example illustrates how to include a custom module in the invocation.
 
 ```xml
 <plugin>
-  <groupId>org.codehaus.enunciate</groupId>
+  <groupId>org.webcohesion.enunciate</groupId>
   <artifactId>maven-enunciate-plugin</artifactId>
   <version>2.0.0-RC.1</version>
 

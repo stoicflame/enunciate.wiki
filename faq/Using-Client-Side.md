@@ -50,12 +50,3 @@ org.apache.commons.httpclient.Cookie cookie = new org.apache.commons.httpclient.
 state.addCookie(cookie);
 serviceImpl.setHttpState(state);
 ```
-
-And, for more advanced, low-level handling of requests, you can create your own instance of `org.codehaus.enunciate.modules.xfire_client.RequestHandler` that will be used to configure the request before the request is sent and the response after the response is received.
-
-```java
-//handler that implements org.codehaus.enunciate.modules.xfire_client.RequestHandler
-com.othercompany.MyRequestHandler requestHandler = new com.othercompany.MyRequestHandler();
-com.mycompany.impl.MyServiceImpl serviceImpl = new com.mycompany.impl.MyServiceImpl();
-serviceImpl.setRequestHandler(requestHandler);
-```
