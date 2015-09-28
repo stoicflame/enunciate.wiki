@@ -156,6 +156,10 @@ In addition to the nested elements of a `MatchingTask` that are used to select t
 The following example exports the documentation to "${docs.dir}", assuming "${enunciate.home}" refers to the enunciate home directory.
 
 ```xml
+<path id="compile.classpath">
+  <!--set up the classpath you need to compile your java source files-->
+</path>
+
 <path id="enunciate.classpath">
   <fileset dir="${enunciate.home}/lib">
     <include name="*.jar"/>
@@ -168,7 +172,7 @@ The following example exports the documentation to "${docs.dir}", assuming "${en
 
 <enunciate basedir="src/main/java" buildDir="${enunciate.working.dir}">
   <include name="**/*.java"/>
-  <classpath refid="enunciate.classpath"/>
+  <classpath refid="compile.classpath"/>
   <export artifactId="docs" destination="${docs.dir}"/>
 </enunciate>
 ```
