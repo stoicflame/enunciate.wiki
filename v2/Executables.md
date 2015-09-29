@@ -31,7 +31,7 @@ example illustrates how to include a custom module in the invocation.
 <plugin>
   <groupId>org.webcohesion.enunciate</groupId>
   <artifactId>maven-enunciate-plugin</artifactId>
-  <version>2.0.0-RC.1</version>
+  <version>2.0.0</version>
 
   <configuration>
     ...
@@ -96,7 +96,7 @@ The following is a pom for the enunciate application. The Java XML client librar
       <plugin>
         <groupId>com.webcohesion.enunciate</groupId>
         <artifactId>enunciate-maven-plugin</artifactId>
-        <version>2.0.0-RC.1</version>
+        <version>2.0.0</version>
         <configuration>
           <exports>
             <java.xml.client.library.binaries>client.jar</java.xml.client.library.binaries>
