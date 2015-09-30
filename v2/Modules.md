@@ -22,8 +22,8 @@ module|description|coordinates
 
 #### Non-Provider Modules
 
-module|description
-------|-----------
+module|description|coordinates
+------|-----------|-----------
 [[c-xml|Module C XML]]|Generates the C/C++ XML client libraries.|`com.webcohesion.enunciate:enunciate-c-xml-client`
 [[csharp-xml|Module C Sharp XML]]|Generates the C# XML client libraries.|`com.webcohesion.enunciate:enunciate-csharp-xml-client`
 [[docs|Module Docs]]|Generates the API documentation.|`com.webcohesion.enunciate:enunciate-docs`
