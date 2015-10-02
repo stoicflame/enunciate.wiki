@@ -5,6 +5,7 @@
 Enunciate can be invoked in a variety of different ways:
 
 * [Maven](#maven)
+* [Gradle](#gradle)
 * [Ant](#ant)
 * [Programmatically in Java](#code)
 
@@ -117,6 +118,14 @@ The following is a pom for the enunciate application. The Java XML client librar
   </dependencies>
 </project>
 ```
+
+<a name="gradle"/>
+
+## Gradle
+
+There's a [Gradle](http://gradle.org/) plugin available at [`com.webcohesion.enunciate:enunciate-gradle`](https://plugins.gradle.org/plugin/com.webcohesion.enunciate).
+
+See the [Enunciate Gradle Project](https://github.com/stoicflame/enunciate-gradle/) for more information.
 
 <a name="ant"/>
 
