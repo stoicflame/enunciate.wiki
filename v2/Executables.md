@@ -25,8 +25,11 @@ groupId|artifactId|modules included
 `com.webcohesion.enunciate`|`enunciate-maven-plugin`|all modules
 `com.webcohesion.enunciate`|`enunciate-slim-maven-plugin`|no modules
 
-Enunciate provides a pluggable interface for defining custom modules, and the following
-example illustrates how to include a custom module in the invocation.
+For each plugin, there are different goals available to run Enunciate: `assemble` and `docs`. The only effective difference between the two goals are the default configuration settings. The `assemble` goal is tailored for `war` packaging; the `docs` goal is used for other types of packaging and requires you to provide the `docsDir`. The `docs` goal can also be used in conjunction with the `maven-site-plugin` to integrate it into the project reporting.
+
+#### Assemble Goal Example
+
+The following example illustrates the `assemble` goal, presumably applied to a project with `war` packaging. It also illustrates how to include a custom Enunciate plugin.
 
 ```xml
 <plugin>
@@ -54,8 +57,26 @@ example illustrates how to include a custom module in the invocation.
 </plugin>
 ```
 
-The `maven-enunciate-slim-plugin` can be used by those who want to have tighter
-control on which modules get included.
+#### Docs Goal Example
+
+```xml
+<plugin>
+  <groupId>org.webcohesion.enunciate</groupId>
+  <artifactId>maven-enunciate-plugin</artifactId>
+  <version>2.0.0</version>
+  <executions>
+    <execution>
+      <goals>
+        <goal>docs</goal>
+      </goals>
+      <configuration>
+        <!-- the directory where to put the docs -->
+        <docsDir>${project.build.directory}/docs</docsDir>
+      </configuration>
+    </execution>
+  </executions>
+</plugin>
+```
 
 #### Configuration
 
