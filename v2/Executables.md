@@ -33,8 +33,8 @@ The following example illustrates the `assemble` goal, presumably applied to a p
 
 ```xml
 <plugin>
-  <groupId>org.webcohesion.enunciate</groupId>
-  <artifactId>maven-enunciate-plugin</artifactId>
+  <groupId>com.webcohesion.enunciate</groupId>
+  <artifactId>enunciate-maven-plugin</artifactId>
   <version>2.0.0</version>
 
   <configuration>
@@ -61,8 +61,8 @@ The following example illustrates the `assemble` goal, presumably applied to a p
 
 ```xml
 <plugin>
-  <groupId>org.webcohesion.enunciate</groupId>
-  <artifactId>maven-enunciate-plugin</artifactId>
+  <groupId>com.webcohesion.enunciate</groupId>
+  <artifactId>enunciate-maven-plugin</artifactId>
   <version>2.0.0</version>
   <executions>
     <execution>
