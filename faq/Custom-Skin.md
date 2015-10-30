@@ -58,6 +58,8 @@ Enunciate will look for a file at `/META-INF/enunciate/docs-base.zip` on your cl
 
 If you need custom HTML, you will have to provide a custom [Freemarker](http://freemarker.org/) transform that will do what you need. The easiest way to do this probably to start with [Enunciate's default Freemarker template](https://github.com/stoicflame/enunciate/blob/v2/docs/src/main/resources/com/webcohesion/enunciate/modules/docs/docs.fmt) and edit it according to your needs. You'll want to refer to the Freemarker docs.
 
+You may be interested in the [[directory of custom themes|Custom Themes]] to browse themes the community has contributed. And please feel free to contribute your own.
+
 #### Custom Freemarker Transform Via Enunciate Configuration File:
 
 ```xml

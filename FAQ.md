@@ -16,6 +16,7 @@
 * [[How do I exclude certain aspects of my API from the generated documentation?|Facets]]
 * [[What annotations are available to provide Enunciate additional information about how to document my API?|Enunciate Specific Annotations]]
 * [[How do I apply a custom skin to the generated documenation?|Custom Skin]]
+* [[Is there a directory of custom themes?|Custom Themes]]
 * [[How do I customize my namespace prefixes?|Custom Namespace Prefixes]]
 * [[How do I customize the file names of the generated WSDL and schema files?|Custom XML File Names]]
 
