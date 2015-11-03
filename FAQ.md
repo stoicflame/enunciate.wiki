@@ -10,6 +10,7 @@
 * [[Why does the documentation say my result type is "unknown," "custom,", or "object"?|Custom Output Type]]
 * [[Can I use Enunciate to generate documentation from non-Java source code?|Non Java Projects]]
 * [[What's up with the "Java compiler has crashed" error?|Java Compiler Crash]]
+* [[Why do I have two "JSON" sections?|Two JSON Sections]]
 
 ## Customization
 
