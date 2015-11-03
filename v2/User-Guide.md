@@ -19,7 +19,7 @@ See [[Modules]] for more information about Enunciate modules, including informat
 
 ## Configuration
 
-Configuration for the Enunciate engine (including any of its modules) is done in a single XML file that conforms to [this schema](https://enunciate.webcohesion.com/schemas/enunciate-2.0.0.xsd). The configuration is defined by a top-level `<enunciate>` element. Here are some of the more interesting attributes applicable to this element:
+Configuration for the Enunciate engine (including any of its modules) is done in a single XML file that conforms to [this schema](https://enunciate.webcohesion.com/schemas/enunciate-2.1.0.xsd). The configuration is defined by a top-level `<enunciate>` element. Here are some of the more interesting attributes applicable to this element:
 
 attribute|description
 ---------|-----------
