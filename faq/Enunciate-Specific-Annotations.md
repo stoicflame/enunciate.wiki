@@ -27,4 +27,6 @@ Annotation|Description
 
 ### Processor Directives
 
+Annotation|Description
+----------|-----------
 `c.w.e.m.Ignore`|Applied to a Java class. Used to suggest to Enunciate that the annotated class should be ignored, if possible. The class may not be able to be ignored if it's explicitly referenced from a service, resource, or data type that is not excluded.
