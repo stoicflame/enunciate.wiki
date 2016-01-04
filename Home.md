@@ -16,16 +16,11 @@ Consider some of these successful applications of Enunciate:
 
 ### Getting Started
 
-To start, select which version of Enunciate you want to use:
+There is a [[getting started guide|https://github.com/stoicflame/enunciate-sample]] available that will walk you through the development of a basic Web service API. To integrate Enunciate into your existing project, take a look at the [[ways to attach Enunciate to your build process|Executables]]. If you're a "show me" kind of a learner, Enunciate has an [[example application|https://github.com/stoicflame/enunciate/tree/v2/examples]] that you can clone from Github. The sample application is kept up-to-date and validated as part of the Enunciate release process.
 
-* [[Enunciate 1.x|Enunciate 1]] is currently available as a full release, but it currently only works on Java version 7 and older.
-* [[Enunciate 2.x|Enunciate 2]] is available as a pre-release and works with Java version 6 and newer (including Java 8). It is anticipated that Enunciate version 2.0.0 will be cut in the next few weeks.
+Once you've got some momentum, you'll probably find the user guide and module documentation useful to refer to Enunciate's configuration options. If you get stuck, check out the [[FAQ]] or raise an issue in the [issue tracker](https://github.com/stoicflame/enunciate/issues). And if you need some extra help, consider asking about [[commercial support|Support]].
 
 If you are migrating from Enunciate 1 to Enunciate 2, take note of the [[Migration Guide]].
-
-There is a getting started guide available for both [[Enunciate 1|Getting Started (Version 1)]] and [[Enunciate 2|https://github.com/stoicflame/enunciate-sample]] that will walk you through the development of a basic Web service API. To integrate Enunciate into your existing project, take a look at the [[ways to attach Enunciate to your build process|Executables]]. If you're a "show me" kind of a learner, Enunciate has some example applications for both [Enunciate 1](https://github.com/stoicflame/enunciate/tree/master/integration-tests) and [Enunciate 2](https://github.com/stoicflame/enunciate/tree/v2/examples) that you can clone from Github and are run and validated as part of the Enunciate release process.
-
-Once you've got some momentum, you'll probably find the user guide and module documentation useful to refer to Enunciate's configuration options. If you get stuck, check out the FAQ or raise an issue in the issue tracker. And if you need some extra help, consider asking about commercial support.
 
 ### About
 
