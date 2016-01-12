@@ -6,6 +6,8 @@ This document serves as a reference for the set of Enunciate-specific annotation
 
 All annotations are contained within the `com.webcohesion.enunciate.metadata` package, which has been abbreviated to `c.w.e.m` below for readability purposes.
 
+All annotations are contained in the `enunciate-core-annotations.jar` (Maven coordinates: `com.webcohesion.enunciate:enunciate-core-annotations`).
+
 ### Enhancements to JAX-RS
 
 Annotation|Description
