@@ -39,7 +39,7 @@ Maven is especially suited to support multi-module Enunciate projects. For this 
 </project>
 ```
 
-The `enunciate-maven-plugin` (see [[Executables]]) will, by default, search for the source jars of all dependencies that are in the same `groupId` as the current module. You can configure this behavior in the `enunciate-maven-plugin` by using the `sourcepathIncludes` and `sourcepathExcludes` plugin configuration options:
+The `enunciate-maven-plugin` (see [[Executables]]) will, by default, search for the source jars of all dependencies that are in the same `groupId` as the current module. You can configure this behavior in the `enunciate-maven-plugin` by using the `sourcepath-includes` and `sourcepath-excludes` plugin configuration options:
 
 ```xml
 <plugin>
@@ -53,19 +53,19 @@ The `enunciate-maven-plugin` (see [[Executables]]) will, by default, search for 
         <goal>assemble</goal>
       </goals>
       <configuration>
-        <sourcepathIncludes>
+        <sourcepath-includes>
           <include>
             <!-- configure Enunciate to look for the source jars for all dependencies in the "com.mycompany.domain" groupId.-->
             <groupId>com.mycompany.domain</groupId>
           </include>
-        </sourcepathIncludes>
-        <sourcepathExcludes>
+        </sourcepath-includes>
+        <sourcepath-excludes>
           <exclude>
             <!-- but exclude com.mycompany.domain:domain-utils -->
             <groupId>com.mycompany.domain</groupId>
             <artifactId>domain-utils</artifactId>
           </exclude>
-        </sourcepathExcludes>
+        </sourcepath-excludes>
       </configuration>
     </execution>
   </executions>
