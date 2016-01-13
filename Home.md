@@ -18,7 +18,7 @@ Consider some of these successful applications of Enunciate:
 
 There is a [[getting started guide|https://github.com/stoicflame/enunciate-sample]] available that will walk you through the development of a basic Web service API. To integrate Enunciate into your existing project, take a look at the [[ways to attach Enunciate to your build process|Executables]]. If you're a "show me" kind of a learner, Enunciate has an [[example application|https://github.com/stoicflame/enunciate/tree/v2/examples]] that you can clone from Github. The sample application is kept up-to-date and validated as part of the Enunciate release process.
 
-Once you've got some momentum, you'll probably find the user guide and module documentation useful to refer to Enunciate's configuration options. If you get stuck, check out the [[FAQ]] or raise an issue in the [issue tracker](https://github.com/stoicflame/enunciate/issues). And if you need some extra help, consider asking about [[commercial support|Support]].
+Once you've got some momentum, you'll probably find the [[user guide|User Guide]] and [[module documentation|Modules]] useful to refer to Enunciate's configuration options. You might also find the [[Enunciate Specific Annotations]] useful to provide custom metadata to the generated documentation. If you get stuck, check out the [[FAQ]] or raise an issue in the [issue tracker](https://github.com/stoicflame/enunciate/issues). And if you need some extra help, consider asking about [[commercial support|Support]].
 
 If you are migrating from Enunciate 1 to Enunciate 2, take note of the [[Migration Guide]].
 

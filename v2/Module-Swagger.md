@@ -17,6 +17,10 @@ attribute|description
 
 ### Elements
 
+#### `scheme`
+
+The `scheme` elements specify the schemes (e.g. "https", "http") to be used for the Swagger UI.
+
 #### `facets`
 
 Facet configuration for the module. See [[Facets]].
