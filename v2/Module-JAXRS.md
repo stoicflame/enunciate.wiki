@@ -1,6 +1,6 @@
 # JAX-RS Module
 
-The JAX-RS module processes all the Java classes that support the JAX-RS framework. The JAX-RS module creates the model that is used to generate all the resource-based documentation for the API.
+The JAX-RS module processes all the Java classes that support the JAX-RS framework. The JAX-RS module creates a model that is used to generate resource-based documentation for the API.
 
 ## Configuration
 
