@@ -11,6 +11,7 @@
 * [[Can I use Enunciate to generate documentation from non-Java source code?|Non Java Projects]]
 * [[What's up with the "Java compiler has crashed" error?|Java Compiler Crash]]
 * [[Why do I have two "JSON" sections in my generated documentation?|Two JSON Sections]]
+* [[How do I tell Enunciate that JSON dates are serialized as strings and not numbers?|JSON Date Formatting]]
 
 ## Customization
 
