@@ -9,4 +9,5 @@ The configuration for the Jackson module is specified by the `jackson` element u
 attribute|description
 ---------|-----------
 `honorJaxb`|Jackson has support for JAXB annotations. This attribute dictates whether JAXB annotations will be honored when modeling the JSON data types. By default, JAXB annotations will be honored only if the Jackson JAXB support classes are found on the classpath.
+`dateFormat`|The default format of the dates. By default, dates are assumed to be serialized using whole numbers. Requires Enunciate 2.3+.
 `datatype-detection`|The "datatype-detection" dictates how the module is to detect data types for the API. The valid values are "passive" (data types will only be detected when other modules and services explicitly depend on the data types), "aggressive" (data types will be detected aggressively, by scanning the entire classpath), and "local" (data types will be detected only from among those in the source code of the current invocation context). Default is "passive".
