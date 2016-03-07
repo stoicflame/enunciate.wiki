@@ -106,6 +106,10 @@ class Person {
 }
 ```
 
+As of Enunciate 2.3, the `@DocumentationExample` annotation also supports a _second_ value
+(e.g. `@DocumentationExample( value = "male", value2 = "female")`) that will be used if the
+example is used multiple times, such as in the case of arrays.
+
 #### `c.w.e.m.rs.ResourceGroup`
 
 Applied to a resource class or a resource method. Used to customize how resources are grouped in the documentation. See [[Module-JAXRS]].
