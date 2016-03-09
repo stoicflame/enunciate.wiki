@@ -58,9 +58,27 @@ Person readPerson(@PathParam("id") String id);
 Person readPersons(@QueryParam("id") String[] ids);
 ```
 
+#### `c.w.e.m.rs.RequestHeaders`
+
+(Since Enunciate 2.3)
+
+Applied to a resource class or a resource method. Used to document the set of request headers that may be included upon invocation of the operation. The request headers annotated on a method are appended to the headers annotated on the defining resource class.
+
+The `@RequestHeaders` annotation was provided as a way to document request headers that aren't explicitly defined by the resource or resource method (such as are handled in a filter or other processor).
+
+##### Example:
+
+```java
+@GET
+@RequestHeaders (
+  @ResponseHeader( name = "X-Auth-Token", description = "The authentication token.")
+)
+Person getPerson(@PathParam("id") String id);
+```
+
 #### `c.w.e.m.rs.ResponseHeaders`
 
-Applied to a resource class or a resource method. Used to document the set of response headers that may be included upon invocation of the operation. The response headers annotated on a method are appended to the warnings annotated on the defining resource class.
+Applied to a resource class or a resource method. Used to document the set of response headers that may be included upon invocation of the operation. The response headers annotated on a method are appended to the headers annotated on the defining resource class.
 
 ##### Example:
 
