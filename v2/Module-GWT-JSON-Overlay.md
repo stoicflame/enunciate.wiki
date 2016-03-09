@@ -10,6 +10,9 @@ attribute|description
 ---------|-----------
 `slug`|The "slug" attribute is used to determine the name of the client-side artifact files. The default is the Enunciate project slug.
 `jarName`|The "jarName" attribute specifies the name of the jar file(s) that are to be created. If no jar name is specified, the name will be calculated from the enunciate slug, or a default will be supplied.
+`groupId`|The "groupId" attribute specifies the Maven `groupId` associated with this artifact, currently used for documentation purposes only.
+`artifactId`|The "artifactId" attribute specifies the Maven `artifactId` associated with this artifact, currently used for documentation purposes only.
+`version`|The "version" attribute specifies the Maven `version` associated with this artifact, currently used for documentation purposes only.
 
 ### Elements
 

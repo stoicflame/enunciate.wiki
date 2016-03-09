@@ -12,6 +12,9 @@ attribute|description
 `jarName`|The "jarName" attribute specifies the name of the jar file(s) that are to be created. If no jar name is specified, the name will be calculated from the enunciate slug, or a default will be supplied.
 `disableCompile`|The "disableCompile" attribute prevents Enunciate from compiling its generated client source files.
 `bundleSourcesWithClasses`|The "bundleSourcesWithClasses" attribute indicates whether the sources and classes should be bundled together in a single jar.
+`groupId`|The "groupId" attribute specifies the Maven `groupId` associated with this artifact, currently used for documentation purposes only.
+`artifactId`|The "artifactId" attribute specifies the Maven `artifactId` associated with this artifact, currently used for documentation purposes only.
+`version`|The "version" attribute specifies the Maven `version` associated with this artifact, currently used for documentation purposes only.
 
 ### Elements
 
