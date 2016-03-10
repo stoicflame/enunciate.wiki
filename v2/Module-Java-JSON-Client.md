@@ -15,6 +15,8 @@ attribute|description
 `groupId`|The "groupId" attribute specifies the Maven `groupId` associated with this artifact, currently used for documentation purposes only.
 `artifactId`|The "artifactId" attribute specifies the Maven `artifactId` associated with this artifact, currently used for documentation purposes only.
 `version`|The "version" attribute specifies the Maven `version` associated with this artifact, currently used for documentation purposes only.
+`javac-source`|The "-source" Javac parameter used to compile the JSON client. Default: "1.5".
+`javac-target`|The "-target" Javac parameter used to compile the JSON client. Default: "1.5".
 
 ### Elements
 
