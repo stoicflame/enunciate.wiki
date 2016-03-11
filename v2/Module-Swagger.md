@@ -24,3 +24,18 @@ The `scheme` elements specify the schemes (e.g. "https", "http") to be used for 
 #### `facets`
 
 Facet configuration for the module. See [[Facets]].
+
+### Updating or Configuring Swagger UI
+
+Enunciate currently uses a static copy of [Swagger UI](https://github.com/swagger-api/swagger-ui) version 2.1.4.
+
+Sometimes there is a need to provide a custom instance of the Swagger UI, such as to provide custom configuration
+of the `SwaggerUI` JavaScript object or to set up custom colors. To do so, download your own copy of Swagger UI,
+tweak it to your needs, and tell Enunciate to use that directory (or zip file) as the "base" using the `base`
+attribute in the configuration file. For example:
+
+```xml
+<enunciate>
+  <modules>
+    <swagger base="/path/to/my/custom/swagger-ui"/>
+```
