@@ -15,6 +15,7 @@ attribute|description
 `freemarkerTemplate`|The "freemarkerTemplate" attribute specifies the file that is the freemarker processing template to use to generate the site. If none is supplied, a default one will be used.
 `base`|The "base" attribute specifies a gzipped file or a directory to use as the documentation base. If none is supplied, a default base will be provided.
 `javadocTagHandling`|The "javadocTagHandling" attribute is used to specify the handling of JavaDoc tags. It must be either "OFF" or the FQN of an instance of net.sf.jelly.apt.util.JavaDocTagHandler
+`disableResourceLinks`|The "disableResourceLinks" attribute is used to determine whether to disable the new window links to the resources. Default: false.
 
 
 ### Elements
