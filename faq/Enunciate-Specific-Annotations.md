@@ -1,8 +1,8 @@
 **Note: The following applies to Enunciate version 2. For information about enunciate-specific annotations in Enunciate 1.x, see [[Enunciate Specific Annotations (Version 1)]]**
 
-# Enunciate-Specific Annotations
+# Enunciate-Specific Annotations and JavaDoc Tags
 
-This document serves as a reference for the set of Enunciate-specific annotations that can be used to enhance the documentation for your Web service API.
+This document serves as a reference for the set of Enunciate-specific annotations and JavaDoc tags that can be used to enhance the documentation for your Web service API.
 
 All annotations are contained within the `com.webcohesion.enunciate.metadata` package, which has been abbreviated to `c.w.e.m` below for readability purposes.
 
@@ -25,6 +25,21 @@ Applied to a resource class or a resource method. Used to document the set of st
 Person readPerson(@PathParam("id") String id);
 ```
 
+#### `@HTTP` JavaDoc Tag
+
+Applied to a resource class or a resource method. Used to document the set of status codes that may be responses to the operation. The status codes annotated on a method are appended to the status codes annotated on the defining resource class. Originally defined by [jax-doclets](http://fromage.github.io/jax-doclets/docs/0.10.0/html/#d0e538).
+
+##### Example:
+
+```java
+/**
+ * @HTTP 404 If the person is not found.
+ */
+@GET
+@Path("person/{id}")
+Person readPerson(@PathParam("id") String id);
+```
+
 #### `c.w.e.m.rs.Warnings`
 
 Applied to a resource class or a resource method. Used to document the set of warning headers that may be included upon invocation of the operation. The warnings annotated on a method are appended to the warnings annotated on the defining resource class.
@@ -40,9 +55,24 @@ Applied to a resource class or a resource method. Used to document the set of wa
 Person readPerson(@PathParam("id") String id);
 ```
 
+#### `@HTTPWarning` JavaDoc Tag
+
+Applied to a resource class or a resource method. Used to document the set of warning headers that may be included upon invocation of the operation. The warnings annotated on a method are appended to the warnings annotated on the defining resource class.
+
+##### Example:
+
+```java
+/**
+ * @HTTPWarning 299 The reason the person wasn't found, if applicable.
+ */
+@GET
+@Path("person/{id}")
+Person readPerson(@PathParam("id") String id);
+```
+
 #### `c.w.e.m.rs.TypeHint`
 
-Applied to a resource method. Some JAX-RS methods may return e.g. `javax.ws.rs.core.Response` and Enunciate can't tell what kind of a response is expected in the response body. The `TypeHint` annotation is used to give Enunciate a hint about what is to be returned.
+Applied to a resource method or resource parameter. Enunciate might not be able to determine the structure of the request and/or response body from the method signature. (For example, some JAX-RS methods may return `javax.ws.rs.core.Response`.) The `TypeHint` annotation is used to give Enunciate a hint about what is to be returned or consumed.
 
 ##### Example:
 
@@ -50,12 +80,46 @@ Applied to a resource method. Some JAX-RS methods may return e.g. `javax.ws.rs.c
 @GET
 @Path("person/{id}")
 @TypeHint (Person.class)
-Person readPerson(@PathParam("id") String id);
+Response readPerson(@PathParam("id") String id);
 
 @GET
 @Path("persons")
 @TypeHint (Person[].class)
-Person readPersons(@QueryParam("id") String[] ids);
+Response readPersons(@QueryParam("id") String[] ids);
+
+@POST
+@Path("person/{id}")
+Person updatePerson(@TypeHint(Person.class) InputStream data);
+```
+
+#### `@returnWrapped` JavaDoc Tag
+
+Applied to a resource method. Enunciate might not be able to determine the structure of the response body from the method signature. (For example, some JAX-RS methods may return `javax.ws.rs.core.Response`.) The `@returnWrapped` JavaDoc tag is used to give Enunciate a hint about what is to be returned. Originally defined by [jax-doclets](http://fromage.github.io/jax-doclets/docs/0.10.0/html/#d0e538).
+
+##### Example:
+
+```java
+/**
+ * @returnWrapped com.mycompany.Person
+ */
+@GET
+@Path("person/{id}")
+Person readPerson(@PathParam("id") String id);
+```
+
+#### `@inputWrapped` JavaDoc Tag
+
+Applied to a resource method. Enunciate might not be able to determine the structure of the request body from the method signature. The `@inputWrapped` JavaDoc tag is used to give Enunciate a hint about what is to be consumed. Originally defined by [jax-doclets](http://fromage.github.io/jax-doclets/docs/0.10.0/html/#d0e538).
+
+##### Example:
+
+```java
+/**
+ * @inputWrapped com.mycompany.Person
+ */
+@POST
+@Path("person/{id}")
+Person updatePerson(InputStream data);
 ```
 
 #### `c.w.e.m.rs.RequestHeaders`
@@ -76,6 +140,20 @@ The `@RequestHeaders` annotation was provided as a way to document request heade
 Person getPerson(@PathParam("id") String id);
 ```
 
+#### `@RequestHeader` JavaDoc Tag
+
+Applied to a resource class or a resource method. Used to document the set of request headers that may be included upon invocation of the operation. The request headers annotated on a method are appended to the headers annotated on the defining resource class. Originally defined by [jax-doclets](http://fromage.github.io/jax-doclets/docs/0.10.0/html/#d0e538).
+
+##### Example:
+
+```java
+/**
+ * @ResponseHeader X-Auth-Token The authentication token.
+ */
+@GET
+Person getPerson(@PathParam("id") String id);
+```
+
 #### `c.w.e.m.rs.ResponseHeaders`
 
 Applied to a resource class or a resource method. Used to document the set of response headers that may be included upon invocation of the operation. The response headers annotated on a method are appended to the headers annotated on the defining resource class.
@@ -90,6 +168,20 @@ Applied to a resource class or a resource method. Used to document the set of re
 Person createPerson(Person person);
 ```
 
+#### `@ResponseHeader` JavaDoc Tag
+
+Applied to a resource class or a resource method. Used to document the set of response headers that may be included upon invocation of the operation. The response headers annotated on a method are appended to the headers annotated on the defining resource class. Originally defined by [jax-doclets](http://fromage.github.io/jax-doclets/docs/0.10.0/html/#d0e538).
+
+##### Example:
+
+```java
+/**
+ * @ResponseHeader Location The location of the created person.
+ */
+@POST
+Person createPerson(Person person);
+```
+
 ### Enhancements for Documentation
 
 #### `c.w.e.m.Label`
@@ -100,6 +192,25 @@ Applied to a resource class, a data type, a web fault or a web service. Used to 
 
 ```java
 @Label ("PersonRelativeAge")
+enum Age {
+
+  old,
+
+  young
+
+}
+```
+
+#### `@label` JavaDoc Tag
+
+Applied to a resource class, a data type, a web fault or a web service. Used to customize the label that is used for the element in the generated documentation.
+
+##### Example:
+
+```java
+/**
+ * @label PersonRelativeAge
+ */
 enum Age {
 
   old,
@@ -127,6 +238,23 @@ class Person {
 As of Enunciate 2.3, the `@DocumentationExample` annotation also supports a _second_ value
 (e.g. `@DocumentationExample( value = "male", value2 = "female")`) that will be used if the
 example is used multiple times, such as in the case of arrays.
+
+#### `@documentationExample` JavaDoc Tag
+
+Applied to a data type accessor (field or property). Used to suggest an example value for XML/JSON examples.
+
+##### Example:
+
+```java
+class Person {
+
+  /**
+   * @documentationExample male
+   */
+  public String gender;
+
+}
+```
 
 #### `c.w.e.m.rs.ResourceGroup`
 
