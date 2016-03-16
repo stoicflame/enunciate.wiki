@@ -62,13 +62,14 @@ Information about the application that hosts the documented API. This is mostly 
 
 #### `api-classes`
 
-The `api-classes` element can be used to filter the list of elements that is provided to the Enunciate engine. For more information, see [[Excluding Classes]].
+The `api-classes` element can be used to exclude or include elements that are provided to the Enunciate engine. For more information, see [[Excluding Including Classes]].
 
 ```xml
 <enunciate ...>
   ...
   <api-classes>
     <exclude pattern="com.mycompany.hide.**"/>
+    <include pattern="com.mycompany.hide.ExceptThisClass"/>
     <exclude pattern="com.mycompany.api.MyClass"/>
   </api-classes>
   ...

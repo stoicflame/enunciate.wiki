@@ -4,7 +4,7 @@
 
 * [[How do I apply Enunciate to a multi-module project? How do I use classes that were built in a different module/project?|Multi Module Projects]]
 * [[I've got a WSDL I need to conform to. Does Enunciate support contract-first development?|Contract First Development]]
-* [[How do I tell Enunciate to ignore a class as part of the public API? How can I mark a class as transient?|Excluding Classes]]
+* [[How do I tell Enunciate to ignore or exclude classes? How do I tell Enunciate to explicitly include classes?|Excluding Including Classes]]
 * [[How do I use Maven to deploy an Enunciate-generated client-side artifact?|Maven Client Side Artifacts]]
 * [[What if I'm not using JAX-RS? Can I still leverage Enunciate's documentation capabilities?|No JAX]]
 * [[Why does the documentation say my result type is "unknown," "custom,", or "object"?|Custom Output Type]]
