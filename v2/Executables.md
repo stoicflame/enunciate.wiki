@@ -80,7 +80,7 @@ The following example illustrates the `assemble` goal, presumably applied to a p
 
 #### Configuration
 
-Note the following configuration parameters for each Maven plugin:
+Note the following configuration parameters for each Maven plugin. Note also that any of these configuration options are overridden by the associated configuration elements in the configuration file.
 
 parameter|type|description
 ---------|----|-----------
