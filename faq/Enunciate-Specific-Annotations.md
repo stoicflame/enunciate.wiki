@@ -182,6 +182,20 @@ Applied to a resource class or a resource method. Used to document the set of re
 Person createPerson(Person person);
 ```
 
+#### `c.w.e.m.rs.ServiceContextRoot`
+
+Applied to a resource class or a resource method. Used to specify a different context root for resources and groups, often used when bundling services with different application paths within an EAR. If resources are grouped by path or by annotation, there exists the possibility of conflicting values for `@ServiceContextRoot`. In such a case, the algorithm for resolving the conflict is undefined; the first annotation encountered by the processor will be selected.
+
+##### Example:
+
+```java
+@ServiceContextRoot("/context")
+@Path("/resource")
+public class MyResource {
+  ...
+}
+```
+
 ### Enhancements for Documentation
 
 #### `c.w.e.m.Label`
