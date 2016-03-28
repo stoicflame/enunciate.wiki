@@ -8,6 +8,14 @@ The modules that are to be included in the Enunciate mechanism are discovered at
 
 There is a set of "provider" modules that you will likely always want enabled. The "provider" modules each interpret and provide a model to the Enunciate engine on which the various other modules might depend in order to do their work. Each provider module defines its model based on the various specifications and libraries that define the model. For example, [JAXB](https://jaxb.java.net/) provides a specification that describes how Java objects are (de)serialized to/from XML. The [[JAXB Enunciate Module|Module JAXB]] uses the Java classes to provide an XML model to Enunciate. Other modules (e.g. [[C# XML|Module C Sharp XML]], [[Java XML|Module Java XML Client]], etc.) use the model provided by the JAXB module to generate code. You'll want to be thoughtful about disabling a provider module because it may have the side-effect of disabling depending modules.
 
+To disable a module, set `disabled="true"` on the module configuration in the Enunciate configuration file, e.g.:
+
+```xml
+<enunciate>
+  <modules>
+    <module-name disabled="true"/>
+```
+
 For more information about how to write your own module, see [[Custom Modules]].
 
 #### Provider Modules
