@@ -37,12 +37,16 @@ A title for your project. For Maven users, the default title is the project name
 A description for your project. For Maven users, the default title is the project description. If you want to add HTML markup for formatting, hyperlinks etc. in your description you can use CDATA.
 
 ```xml
-<description>
-   <![CDATA[
+<enunciate ...>
+  ...
+  <description>
+    <![CDATA[
       <h1>Your headline</h1>
       <p>Your tagline and a <a href="http://your.homepage.url">link to more details</a></p>
-   ]]>
-</description>
+    ]]>
+  </description>
+  ...
+</enunciate>
 ```
 
 #### `copyright`
