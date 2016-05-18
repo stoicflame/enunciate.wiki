@@ -9,6 +9,7 @@ artifact id|module|description
 `docs`|[[docs|Module Docs]]|The directory that contains the generated API documentation.
 `java.xml.client.library`|[[java-xml-client|Module Java XML Client]]|The Java client library for XML.
 `java.json.client.library`|[[java-json-client|Module Java JSON Client]]|The Java client library for JSON.
+`js.client.library`|[[javascript-client|Module JS]]|The JavaScript client library for JSON.
 `c.xml.client.library`|[[c|Module C XML]]|The C/C++ client library for XML.
 `objc.xml.client.library`|[[obj-c|Module Obj C XML]]|The Objective C client library for XML.
 `ruby.json.client.library`|[[ruby|Module Ruby JSON]]|The Ruby client library for JSON.
