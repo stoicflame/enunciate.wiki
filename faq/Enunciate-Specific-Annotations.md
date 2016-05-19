@@ -312,3 +312,18 @@ class PersonUtils {
 
 }
 ```
+
+#### `c.w.e.m.json.JsonSeeAlso`
+
+Applied to a Java class that defines a JSON type. Used to suggest to Enunciate that other classes should be considered as JSON data types.
+
+##### Example:
+
+```java
+@JsonSeeAlso(
+  { OtherJsonObject.class, OtherJsonObject2.class }
+)
+class MyJsonObject {
+
+}
+```
