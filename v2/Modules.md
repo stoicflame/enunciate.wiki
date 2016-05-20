@@ -12,8 +12,8 @@ To disable a module, set `disabled="true"` on the module configuration in the En
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<enunciate 
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+<enunciate
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:noNamespaceSchemaLocation="http://enunciate.webcohesion.com/schemas/enunciate-2.3.0.xsd">
   <modules>
     <gwt-json-overlay disabled="true"/>
@@ -43,6 +43,7 @@ module|description|coordinates
 [[docs|Module Docs]]|Generates the API documentation.|`com.webcohesion.enunciate:enunciate-docs`
 [[java-xml-client|Module Java XML Client]]|Generates the Java XML client libraries.|`com.webcohesion.enunciate:enunciate-java-xml-client`
 [[java-json-client|Module Java JSON Client]]|Generates the Java JSON client libraries.|`com.webcohesion.enunciate:enunciate-java-json-client`
+[[javascript-client|Module JS Client]]|The JavaScript client library for JSON.|`com.webcohesion.enunciate:enunciate-javascript-client`
 [[gwt-json-overlay|Module GWT JSON Overlay]]|Generates the GWT JSON Overlays.|`com.webcohesion.enunciate:enunciate-gwt-json-overlay`
 [[obj-c-xml|Module Obj C XML]]|Generates the Objective-C XML client libraries.|`com.webcohesion.enunciate:enunciate-obj-c-xml-client`
 [[php-xml|Module PHP XML]]|Generates the PHP XML client libraries.|`com.webcohesion.enunciate:enunciate-php-xml-client`
