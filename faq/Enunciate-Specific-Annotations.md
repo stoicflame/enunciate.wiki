@@ -298,6 +298,41 @@ class PersonResource {
 }
 ```
 
+#### `c.w.e.m.Style(s)`
+
+Applied to a data type, data property, service class, resource class, resource method, or resource resource parameter. Used to apply custom styles to the generated documentation for the specific properties. For more information, see [[the documentation on creating a custom skin|Custom Skin]].
+
+##### Example:
+
+```java
+@com.webcohesion.enunciate.metadata.Style("secured")
+public Date created
+```
+
+##### Example:
+
+```java
+@com.webcohesion.enunciate.metadata.Styles(
+  @com.webcohesion.enunciate.metadata.Style("secured"),
+  @com.webcohesion.enunciate.metadata.Style("conditional")
+)
+public Date created
+```
+
+#### `@style` JavaDoc Tag
+
+Applied to a data type, data property, service class, resource class, resource method, or resource resource parameter. Used to apply custom styles to the generated documentation for the specific properties. For more information, see [[the documentation on creating a custom skin|Custom Skin]].
+
+##### Example:
+
+```java
+/**
+ * @style secured
+ * @style conditional
+ */
+public Date created
+```
+
 ### Processor Directives
 
 #### `c.w.e.m.Ignore`

@@ -19,11 +19,11 @@ See [[Modules]] for more information about Enunciate modules, including informat
 
 ## Configuration
 
-Configuration for the Enunciate engine (including any of its modules) is done in a single XML file that conforms to [this schema](https://enunciate.webcohesion.com/schemas/enunciate-2.3.0.xsd). The configuration is defined by a top-level `<enunciate>` element. 
+Configuration for the Enunciate engine (including any of its modules) is done in a single XML file that conforms to [this schema](https://enunciate.webcohesion.com/schemas/enunciate-2.3.0.xsd). The configuration is defined by a top-level `<enunciate>` element.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<enunciate 
+<enunciate
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:noNamespaceSchemaLocation="http://enunciate.webcohesion.com/schemas/enunciate-2.3.0.xsd">
 ...
@@ -111,6 +111,20 @@ The `facets` element is used to configure how API facets are to be used in the p
     <include name="Public"/>
     <exclude name="Admin"/>
   </facets>
+  ...
+</enunciate>
+```
+
+#### `styles`
+
+The `styles` element is used to configure styles that can be applied to specific aspects of the generated documentation. For more information, see [[the documentation on creating a custom skin|Custom Skin]].
+
+```xml
+<enunciate>
+  ...
+  <styles>
+    <annotation name="org.apache.shiro.authz.annotation.RequiresAuthentication" style="secured"/>
+  </styles>
   ...
 </enunciate>
 ```

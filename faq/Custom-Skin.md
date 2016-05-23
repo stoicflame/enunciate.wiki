@@ -36,6 +36,61 @@ If you're happy enough with just adjusting some colors and fonts, you can apply 
 
 Enunciate will look for a file at `/META-INF/enunciate/css/style.css` on your classpath. If that file is found, it will be used as your custom CSS file.
 
+#### Providing Custom Styles
+
+As of Enunciate 2.4, you can annotate data types, properties, services, resources, methods, parameters, etc. in such a way that Enunciate will apply a custom CSS style to the names of these elements in the generated documentation.
+
+```java
+@com.webcohesion.enunciate.metadata.Style("secured")
+public Date created
+```
+
+Will have the "secured" CSS style applied to its name in the documentation:
+
+```html
+<tr>
+  <td><span class="property-name secured">created</span></td>
+  ...
+</tr>
+```
+
+Or you can provide multiple styles:
+
+```java
+@com.webcohesion.enunciate.metadata.Styles(
+  @com.webcohesion.enunciate.metadata.Style("secured"),
+  @com.webcohesion.enunciate.metadata.Style("conditional")
+)
+public Date created
+```
+
+Or you can use JavaDoc:
+
+```java
+/**
+ * @style secured
+ * @style conditional
+ */
+public Date created
+```
+
+Or you can provide your own annotations:
+
+```java
+@Style("secured")
+public @interface Secured {
+}
+```
+
+Or you can configure custom annotations:
+
+```xml
+<enunciate>
+  <styles>
+    <annotation name="org.apache.shiro.authz.annotation.RequiresAuthentication" style="secured"/>
+```
+
+
 ### Custom Documentation Base
 
 A "documentation base" is the set of files that are used and referenced by the generated documentation, e.g. images and javascript files.
