@@ -10,6 +10,8 @@ However, you'll quickly notice that any classes that reside in modules different
 
 In order for Enunciate to leverage the additional goodies found in the original Java source code, Enunciate needs to be provided with the source path for these classes. For more information about the source path, see [javac: Searching for Types](http://docs.oracle.com/javase/7/docs/technotes/tools/solaris/javac.html#searching).
 
+In addition to providing a correct source path, Enunciate needs to be configured to include the source files of the API classes. For more information, see [[Discovering Source Files]].
+
 ### Maven Users
 
 Maven is especially suited to support multi-module Enunciate projects. For this example, consider a module named "domain" that contains classes that are to be imported into an Enunciate-supported war module named "webapp". In the pom.xml for the domain module, just leverage the maven-source-plugin to provide the source jar with the module:

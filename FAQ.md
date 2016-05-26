@@ -3,6 +3,7 @@
 ## Project Setup
 
 * [[How do I apply Enunciate to a multi-module project? How do I use classes that were built in a different module/project?|Multi Module Projects]]
+* [[Why isn't the documentation in my JavaDoc comments getting picked up by Enunciate?|Discovering Source Files]]
 * [[I've got a WSDL I need to conform to. Does Enunciate support contract-first development?|Contract First Development]]
 * [[How do I tell Enunciate to ignore or exclude classes? How do I tell Enunciate to explicitly include classes?|Excluding Including Classes]]
 * [[How do I use Maven to deploy an Enunciate-generated client-side artifact?|Maven Client Side Artifacts]]
