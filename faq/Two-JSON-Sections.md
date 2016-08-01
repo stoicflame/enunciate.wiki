@@ -5,6 +5,7 @@ If Enunciate unexpectedly generates two "JSON" sections of your documentation, i
 * Remove either Jackson 1 or Jackson 2 from your classpath.
 * Disable the "jackson" module.
 * Disable the "jackson1" module.
+* Disable the "jackson2" module.
 
 Here's how you might disable the "jackson" module using your Enunciate configuration file:
 
