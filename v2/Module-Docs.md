@@ -18,6 +18,7 @@ attribute|description
 `disableResourceLinks`|The "disableResourceLinks" attribute is used to determine whether to disable the new window links to the resources. Default: false.
 `faviconUri`|The (absolute or relative) URI to the favicon for the generated documentation. Default is to have no favicon.
 `includeApplicationRoot`|Whether to include the application root in the generated documentation. Default: false. Since: Enunciate 2.4.
+`apiRelativePath`|The relative path from the docs to the API. By default, the API relative path will be calculated based on `docsSubdir`. Since: 2.5
 
 
 ### Elements
