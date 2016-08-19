@@ -60,6 +60,21 @@ A description for your project. For Maven users, the default title is the projec
 </enunciate>
 ```
 
+The `description` element also supports the following attributes:
+
+attribute|description
+---------|-----------
+`package`|The package that contains package-info with the text of the description.
+`file`|A file that contains text of the description.
+
+```xml
+<enunciate ...>
+  ...
+  <description file="/path/to/my/description.html"/>
+  ...
+</enunciate>
+```
+
 #### `copyright`
 
 A copyright for the documentation and generated code.
