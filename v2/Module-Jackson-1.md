@@ -12,3 +12,14 @@ attribute|description
 `dateFormat`|The default format of the dates. By default, dates are assumed to be serialized using whole numbers. Requires Enunciate 2.3+.
 `datatype-detection`|The "datatype-detection" dictates how the module is to detect data types for the API. The valid values are "passive" (data types will only be detected when other modules and services explicitly depend on the data types), "aggressive" (data types will be detected aggressively, by scanning the entire classpath), and "local" (data types will be detected only from among those in the source code of the current invocation context). Default is "passive".
 `collapse-type-hierarchy`|(Since 2.4) Whether to collapse the type hierarchy for JSON data types, removing the concept of supertypes from the generated documentation. By default, Enunciate will document JSON data type hierarchies.
+
+### Elements
+
+The `jackson1` element supports the following child elements:
+
+#### `mixin`
+
+The "mixin" subelement of the "jackson1" element is used to declare Jackson mixin annotation classes. These "mixin" elements support the following attributes:
+
+* The "target" attribute specifies the target class for the mixin.
+* The "source" attribute specifies the mixin source that carries the annotations to be mixed in.
