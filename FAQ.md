@@ -29,7 +29,7 @@
 
 ## Integration
 
-* [[Does Enunciate Integrate with Lombok?|Lomok]]
+* [[Does Enunciate Integrate with Lombok?|Lombok]]
 * [[What if I'm not using JAX-RS or Spring? Can I still leverage Enunciate's documentation capabilities?|No JAX]]
 * [[Can I use Enunciate to generate documentation from non-Java source code?|Non Java Projects]]
 
