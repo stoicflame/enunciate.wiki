@@ -9,8 +9,6 @@
 * [[How do I apply Enunciate to a multi-module project? How do I use classes that were built in a different module/project?|Multi Module Projects]]
 * [[I've got a WSDL I need to conform to. Does Enunciate support contract-first development?|Contract First Development]]
 * [[How do I use Maven to deploy an Enunciate-generated client-side artifact?|Maven Client Side Artifacts]]
-* [[What if I'm not using JAX-RS or Spring? Can I still leverage Enunciate's documentation capabilities?|No JAX]]
-* [[Can I use Enunciate to generate documentation from non-Java source code?|Non Java Projects]]
 * [[What's up with the "Java compiler has crashed" error?|Java Compiler Crash]]
 * [[Why do I have two "JSON" sections in my generated documentation?|Two JSON Sections]]
 * [[How do I tell Enunciate that JSON dates are serialized as strings and not numbers?|JSON Date Formatting]]
@@ -28,6 +26,12 @@
 
 * [[How do I do HTTP Auth/set cookies/set proxy with the generated client code?|Using Client Side]]
 * [Perl?](https://github.com/stoicflame/enunciate/issues/63)
+
+## Integration
+
+* [[Does Enunciate Integrate with Lombok?|Lomok]]
+* [[What if I'm not using JAX-RS or Spring? Can I still leverage Enunciate's documentation capabilities?|No JAX]]
+* [[Can I use Enunciate to generate documentation from non-Java source code?|Non Java Projects]]
 
 ## Enunciate 1.x
 
