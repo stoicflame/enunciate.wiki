@@ -1,7 +1,43 @@
 # Lombok Support
 
-It is possible to integrate Enunciate with [Project Lombok](https://projectlombok.org/). This is done
-in two steps:
+It is possible to integrate Enunciate with [Project Lombok](https://projectlombok.org/).
+
+## Enunciate 2.7+
+
+As of Enunciate 2.7, Enunciate provides a `lombok-support` module that will natively
+handle Lombok annotations. It is an optional module, and will therefore need to
+be explicitly included in the Enunciate classpath. Maven users do it like this:
+
+```xml
+<plugin>
+  <groupId>com.webcohesion.enunciate</groupId>
+  <artifactId>enunciate-maven-plugin</artifactId>
+  <version>${enunciate.version}</version>
+
+  <configuration>
+    ...
+  </configuration>
+  <executions>
+    <execution>
+      <goals>
+        <goal>assemble</goal>
+      </goals>
+    </execution>
+  </executions>
+  <dependencies>
+    <dependency>
+      <groupId>com.webcohesion.enunciate</groupId>
+      <artifactId>enunciate-lombok</artifactId>
+      <version>${enunciate.version}</version>
+    </dependency>
+  </dependencies>
+</plugin>
+```
+
+## Enunciate < 2.7
+
+
+This is done in two steps:
 
 1. Configure Lombok to Generate the Sources
 2. Configure Enunciate to Use the Generated Sources
