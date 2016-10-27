@@ -9,3 +9,4 @@ The configuration for the JAXB  module is specified by the `jaxb` element under 
 attribute|description
 ---------|-----------
 `datatype-detection`|The "datatype-detection" dictates how the module is to detect data types for the API. The valid values are "passive" (data types will only be detected when other modules and services explicitly depend on the data types), "aggressive" (data types will be detected aggressively, by scanning the entire classpath), and "local" (data types will be detected only from among those in the source code of the current invocation context). Default is "passive".
+`disableExamples`|(Since 2.7) Whether to disable examples in the generated documentation. Default: `false`.
