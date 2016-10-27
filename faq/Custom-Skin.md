@@ -68,6 +68,7 @@ style name|description
 `response-description`|Applied to the text that contains the response description.
 `response-type`|Applied to the text that contains the response type.
 `resources`|(Since 2.7) Applied to the table that lists the API resources.
+`resource-name`|Applied to the text that provides the resource name.
 `resource-path`|Applied to the text that contains the resource path.
 `resource-method`|Applied to the text that contains the resource method.
 `resource-description`|Applied to the text that contains the resource description.
