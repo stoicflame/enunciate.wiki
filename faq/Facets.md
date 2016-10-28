@@ -22,6 +22,19 @@ Enunciate provides the following annotations that are used to apply facets to yo
 
 The `Facet` annotation allows you to provide a name and some documentation associated with the facet.
 
+In addition to the annotations, facets can be applied to classes using Enunciate configuration:
+
+```xml
+<enunciate ...>
+  ...
+  <api-classes>
+    <facet name="admin" pattern="com.mycompany.admin.**"/>
+    <facet name="admin" pattern="com.mycompany.dto.AdminDto"/>
+  </api-classes>
+  ...
+</enunciate>
+```
+
 ### Custom Facet Annotations
 
 You can also define your own facet annotations:
