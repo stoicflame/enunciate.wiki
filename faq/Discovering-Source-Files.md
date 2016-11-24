@@ -40,15 +40,13 @@ and `sourcepath-excludes` elements of the plugin configuration:
         <configuration>
           <sourcepath-includes>
             <sourcepath-include>
-              <include>
-                <!-- Include all sources artifacts in groupId "com.othercompany" on the sourcepath. -->
-                <groupId>com.othercompany</groupId>
-              </include>
-              <include>
-                <!-- Include the "com.external:external" artifact on the sourcepath. -->
-                <groupId>com.external</groupId>
-                <artifactId>external</artifactId>
-              </include>
+              <!-- Include all sources artifacts in groupId "com.othercompany" on the sourcepath. -->
+              <groupId>com.othercompany</groupId>
+            </sourcepath-include>
+            <sourcepath-include>
+              <!-- Include the "com.external:external" artifact on the sourcepath. -->
+              <groupId>com.external</groupId>
+              <artifactId>external</artifactId>
             </sourcepath-include>
           </sourcepath-includes>
         </configuration>
