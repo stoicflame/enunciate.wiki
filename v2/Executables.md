@@ -91,7 +91,7 @@ includes|String[]|List of api include patterns. Shortcut for the include pattern
 excludes|String[]|List of api exclude patterns. Shortcut for the exclude pattern mechanism in the config.
 projectExtensions|String[]|List of modules that should be included as "project extensions", meaning their generated output will be included in the Maven project, and in any IDEs that use the Maven project to define their own project structure.
 exports|Map|The map of Enunciate artifacts to export. Map of artifact id to destination.
-artifacts|list of 'artifact'|The list of artifacts to attach to the project. Each 'artifact' element supports a 'enunciateArtifactId', 'classifier', and 'artifactType'. This means that the enunciate artifact identified by 'enunciateArtifatId' will be attached to the project with as an artifact of type 'artifactType' and a classifier 'classifier'.
+artifacts|list of 'artifact'|The list of artifacts to attach to the project. Each 'artifact' element supports a 'enunciateArtifactId', 'classifier', and 'artifactType'. This means that the enunciate artifact identified by 'enunciateArtifactId' will be attached to the project with as an artifact of type 'artifactType' and a classifier 'classifier'.
 compilerArgs|array|List of additional arguments passed to Enunciate's Java compiler when compiling the project.
 source|String|javac -source version parameter; defaults to the "source" of the maven-compiler-plugin.
 target|String|javac -target version parameter; defaults to the "target" of the maven-compiler-plugin.
