@@ -24,6 +24,7 @@ Applied to a resource class or a resource method. Used to document the set of st
 })
 Person readPerson(@PathParam("id") String id);
 ```
+`@ResponseCode` optionally takes a `type` property to associate a specific response object with this code. (Example: `type=@TypeHint(ErrorResponse.class)`)
 
 #### `@HTTP` JavaDoc Tag
 
