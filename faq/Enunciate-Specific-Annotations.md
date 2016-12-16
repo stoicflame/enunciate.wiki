@@ -237,7 +237,16 @@ enum Age {
 
 #### `c.w.e.m.DocumentationExample`
 
-Applied to a data type accessor (field or property). Used to suggest an example value for XML/JSON examples.
+Applied to a data type accessor (field or property) or a resource method.
+
+Used to suggest example value(s) for XML/JSON examples. As of Enunciate 2.3, the
+`@DocumentationExample` annotation also supports a _second_ value
+(e.g. `@DocumentationExample( value = "male", value2 = "female")`) that will be used if the
+example is used multiple times, such as in the case of arrays.
+
+As of Enunciate 2.8, the `@DocumentationExample` annotation can also be used to
+suggest a specific data type to be used, such as when a specific subclass is
+desired as the example.
 
 ##### Example:
 
@@ -247,12 +256,12 @@ class Person {
   @DocumentationExample("male")
   public String gender;
 
+  @DocumentationExample(type=@TypeHint(Cat.class))
+  public Pet pet;
+
 }
 ```
 
-As of Enunciate 2.3, the `@DocumentationExample` annotation also supports a _second_ value
-(e.g. `@DocumentationExample( value = "male", value2 = "female")`) that will be used if the
-example is used multiple times, such as in the case of arrays.
 
 #### `@documentationExample` JavaDoc Tag
 
@@ -267,6 +276,25 @@ class Person {
    * @documentationExample male
    */
   public String gender;
+
+}
+```
+
+#### `@documentationType` JavaDoc Tag
+
+As of Enunciate 2.8, applied to a data type accessor (field or property) or a resource method,
+used to suggest a specific data type to be used, such as when a specific subclass is
+desired as the example.
+
+##### Example:
+
+```java
+class Person {
+
+  /**
+   * @documentationType com.mycompany.Cat
+   */
+  public Pet pet;
 
 }
 ```
