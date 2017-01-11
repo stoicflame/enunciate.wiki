@@ -58,7 +58,7 @@ Enunciate will look for a file at `/META-INF/enunciate/docs-base.zip` on your cl
 
 ### Custom Freemarker Transform
 
-If you need custom HTML, you will have to provide a custom [Freemarker](http://freemarker.sourceforge.net/) transform that will do what you need. The easiest way to do this probably to start with [Enunciate's default Freemarker transform](https://github.com/stoicflame/enunciate/blob/master/docs/src/main/resources/org/codehaus/enunciate/modules/docs/docs.fmt) and edit it according to your needs. You'll want to refer to the [freemarker guide on XML processing](http://freemarker.sourceforge.net/docs/xgui.html).
+If you need custom HTML, you will have to provide a custom [Freemarker](http://freemarker.sourceforge.net/) transform that will do what you need. The easiest way to do this probably to start with [Enunciate's default Freemarker transform](https://github.com/stoicflame/enunciate/blob/v1.30/docs/src/main/resources/org/codehaus/enunciate/modules/docs/docs.fmt) and edit it according to your needs. You'll want to refer to the [freemarker guide on XML processing](http://freemarker.sourceforge.net/docs/xgui.html).
 
 #### Custom Freemarker Transform Via Enunciate Configuration File:
 
