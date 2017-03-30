@@ -66,6 +66,7 @@ attribute|description
 ---------|-----------
 `package`|The package that contains package-info with the text of the description.
 `file`|A file that contains text of the description.
+`format`|(As of version 2.9) The format of the description: "markdown" or "html". Default: "html".
 
 ```xml
 <enunciate ...>
