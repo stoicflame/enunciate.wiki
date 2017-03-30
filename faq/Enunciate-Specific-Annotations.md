@@ -8,7 +8,7 @@ All annotations are contained within the `com.webcohesion.enunciate.metadata` pa
 
 All annotations are contained in the `enunciate-core-annotations.jar` (Maven coordinates: `com.webcohesion.enunciate:enunciate-core-annotations`).
 
-### Enhancements to JAX-RS
+### Enhancements to REST API
 
 #### `c.w.e.m.rs.StatusCodes`
 
@@ -360,6 +360,78 @@ Applied to a data type, data property, service class, resource class, resource m
  * @style conditional
  */
 public Date created
+```
+
+#### `@responseExample` JavaDoc Tag
+
+(Since 2.9.0)
+
+Applied to a resource method. Used to provide a custom example response body. Requires the media type to which the example is applicable.
+
+If the value starts with "classpath:", it will be interpreted as a reference to a text file on the classpath.
+
+If the value starts with "file:", it will be interpreted as a reference to a text file on the file system.
+
+##### Example:
+
+```java
+/**
+ * @responseExample application/json { "name" : "Harry Truman", "birth" : "1884-05-08" }
+ * @responseExample application/xml
+ *   <person>
+ *     <name>Harry Truman</name>
+ *     <birth>1884-05-08</birth>
+ *   </person>
+ */
+@GET
+Person getPerson(@PathParam("id") String id);
+```
+
+##### Example:
+
+```java
+/**
+ * @responseExample application/json file:/path/to/example.json
+ * @responseExample application/xml classpath:/reference/to/example.xml
+ */
+@GET
+Person getPerson(@PathParam("id") String id);
+```
+
+#### `@requestExample` JavaDoc Tag
+
+(Since 2.9.0)
+
+Applied to a resource method. Used to provide a custom example request body. Requires the media type to which the example is applicable.
+
+If the value starts with "classpath:", it will be interpreted as a reference to a text file on the classpath.
+
+If the value starts with "file:", it will be interpreted as a reference to a text file on the file system.
+
+##### Example:
+
+```java
+/**
+ * @requestExample application/json { "name" : "Harry Truman", "birth" : "1884-05-08" }
+ * @requestExample application/xml
+ *   <person>
+ *     <name>Harry Truman</name>
+ *     <birth>1884-05-08</birth>
+ *   </person>
+ */
+@POST
+void createPerson(Person person);
+```
+
+##### Example:
+
+```java
+/**
+ * @requestExample application/json file:/path/to/example.json
+ * @requestExample application/xml classpath:/reference/to/example.xml
+ */
+ @POST
+ void createPerson(Person person);
 ```
 
 ### Processor Directives
