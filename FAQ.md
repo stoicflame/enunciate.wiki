@@ -12,6 +12,7 @@
 * [[What's up with the "Java compiler has crashed" error?|Java Compiler Crash]]
 * [[Why do I have two "JSON" sections in my generated documentation?|Two JSON Sections]]
 * [[How do I tell Enunciate that JSON dates are serialized as strings and not numbers?|JSON Date Formatting]]
+* [[Why won't Enunciate "see" my annotations|Annotation Visibility]]
 
 ## Customization
 
