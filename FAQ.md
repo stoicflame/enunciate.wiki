@@ -13,6 +13,7 @@
 * [[Why do I have two "JSON" sections in my generated documentation?|Two JSON Sections]]
 * [[How do I tell Enunciate that JSON dates are serialized as strings and not numbers?|JSON Date Formatting]]
 * [[Why won't Enunciate "see" my annotations|Annotation Visibility]]
+* [How do I disable Enunciate's noisy warnings?](https://github.com/stoicflame/enunciate/issues/602)
 
 ## Customization
 
