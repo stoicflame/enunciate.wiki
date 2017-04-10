@@ -364,7 +364,7 @@ public Date created
 
 #### `@responseExample` JavaDoc Tag
 
-(Since 2.9.0)
+(Since 2.9.1)
 
 Applied to a resource method. Used to provide a custom example response body. Requires the media type to which the example is applicable.
 
@@ -400,7 +400,7 @@ Person getPerson(@PathParam("id") String id);
 
 #### `@requestExample` JavaDoc Tag
 
-(Since 2.9.0)
+(Since 2.9.1)
 
 Applied to a resource method. Used to provide a custom example request body. Requires the media type to which the example is applicable.
 
