@@ -25,3 +25,12 @@ The "mixin" subelement of the "jackson" element is used to declare Jackson mixin
 
 * The "target" attribute specifies the target class for the mixin.
 * The "source" attribute specifies the mixin source that carries the annotations to be mixed in.
+
+#### `accessor-visibility`
+
+(As of Enunciate 2.10)
+
+The "accessor-visibility" subelement of the "jackson" element is used to declare Jackson default accessor visibility. These "accessor-visibility" elements support the following attributes:
+
+* The "type" attribute specifies the type of the accessor ("getter", "setter", "creator", "field", "is_getter", "all")
+* The "visibility" attribute specifies the default visibility ("any", "non_private", "protected_and_public", "public_only", "none", "default")
