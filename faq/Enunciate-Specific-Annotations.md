@@ -136,7 +136,7 @@ The `@RequestHeaders` annotation was provided as a way to document request heade
 ```java
 @GET
 @RequestHeaders (
-  @ResponseHeader( name = "X-Auth-Token", description = "The authentication token.")
+  @RequestHeader( name = "X-Auth-Token", description = "The authentication token.")
 )
 Person getPerson(@PathParam("id") String id);
 ```
