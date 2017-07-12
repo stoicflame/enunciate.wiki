@@ -19,4 +19,12 @@ The `jaxrs` element supports the following child elements:
 
 #### `application`
 
-Some JAX-RS applications could be mounted at a subcontext of the application. This elements allows for Enunciate to be aware of the               subcontext of the JAX-RS application. The `application` element supports a single attribute, `path` that specifies the subpath.
+Some JAX-RS applications could be mounted at a subcontext of the application. This elements allows for Enunciate to be aware of the subcontext of the JAX-RS application. The `application` element supports a single attribute, `path` that specifies the subpath.
+
+#### `custom-system-parameter-annotation`
+
+Some frameworks provide custom annotations that are used to inject framework-proprietary data into a JAX-RS method. The `custom-system-parameter-annotation` element provides a way to tell Enunciate about these custom annotations so Enunciate will know to ignore the parameters to which the annotations apply. The `custom-system-parameter-annotation` supports a single attribute, `qualifiedName`, that is used to provide the fully-qualified name of the annotation.
+
+#### `custom-resource-parameter-annotation`
+
+Some frameworks provide custom annotations that are used to describe a special kind of resource parameter. The `custom-resource-parameter-annotation` element provides a way to tell Enunciate about these custom annotations. Enunciate will make a best attempt to describe these parameters using the name of the annotation. The `custom-resource-parameter-annotation` supports a single attribute, `qualifiedName`, that is used to provide the fully-qualified name of the annotation.
