@@ -449,6 +449,23 @@ class PersonUtils {
 }
 ```
 
+#### `@ignore` JavaDoc Tag
+
+(Since 2.10)
+
+Applied to a Java class. Used to suggest to Enunciate that the annotated class should be ignored, if possible. The class may not be able to be ignored if it's explicitly referenced from a service, resource, or data type that is not excluded.
+
+##### Example:
+
+```java
+/**
+ * @ignore
+ */
+class PersonUtils {
+
+}
+```
+
 #### `c.w.e.m.json.JsonSeeAlso`
 
 Applied to a Java class that defines a JSON type. Used to suggest to Enunciate that other classes should be considered as JSON data types.
