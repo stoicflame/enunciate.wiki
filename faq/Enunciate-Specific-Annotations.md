@@ -237,7 +237,7 @@ enum Age {
 
 #### `c.w.e.m.DocumentationExample`
 
-Applied to a data type accessor (field or property) or a resource method.
+Applied to a data type accessor (field or property), a resource method, or a data type.
 
 Used to suggest example value(s) for XML/JSON examples. As of Enunciate 2.3, the
 `@DocumentationExample` annotation also supports a _second_ value
@@ -265,7 +265,7 @@ class Person {
 
 #### `@documentationExample` JavaDoc Tag
 
-Applied to a data type accessor (field or property). Used to suggest an example value for XML/JSON examples.
+Applied to a data type accessor (field or property) or a data type. Used to suggest an example value for XML/JSON examples.
 
 ##### Example:
 
