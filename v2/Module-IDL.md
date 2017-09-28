@@ -10,6 +10,7 @@ attribute|description
 ---------|-----------
 `wadlStylesheetUri`|The "wadlStylesheetUri" attribute specifies a stylesheet used for the WADL.
 `disableWadl`|Whether to disable wadl generation.
+`linkJsonToXml`|Whether to link JSON media types to their XML data types. (As of Enunciate 2.10.)
 
 ### Elements
 
