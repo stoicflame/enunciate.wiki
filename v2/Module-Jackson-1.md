@@ -35,3 +35,12 @@ The "accessor-visibility" subelement of the "jackson1" element is used to declar
 
 * The "type" attribute specifies the type of the accessor ("getter", "setter", "creator", "field", "is_getter", "all")
 * The "visibility" attribute specifies the default visibility ("any", "non_private", "protected_and_public", "public_only", "none", "default")
+
+#### `examples`
+
+(As of 2.10.)
+
+The "examples" subelement of the "jackson1" element is used to declare external documentation examples. Child "example" elements support the following attributes:
+
+* The "type" attribute specifies documentation type for which to provide an example.
+* The "example" attribute specifies the text of the documentation example.
