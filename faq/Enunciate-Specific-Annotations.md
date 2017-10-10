@@ -434,6 +434,30 @@ void createPerson(Person person);
  void createPerson(Person person);
 ```
 
+#### `c.w.e.m.ReadOnly`
+
+As of Enunciate 2.10, applied to a data property. Used to mark a property as "read only".
+
+##### Example:
+
+```java
+@com.webcohesion.enunciate.metadata.ReadOnly
+public String id;
+```
+
+#### `@readonly` JavaDoc Tag
+
+As of Enunciate 2.10, applied to a data property. Used to mark a property as "read only".
+
+##### Example:
+
+```java
+/**
+ * @readonly
+ */
+public String id;
+```
+
 ### Processor Directives
 
 #### `c.w.e.m.Ignore`
