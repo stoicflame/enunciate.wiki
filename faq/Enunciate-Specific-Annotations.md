@@ -237,9 +237,10 @@ enum Age {
 
 #### `c.w.e.m.DocumentationExample`
 
-Applied to a data type accessor (field or property), a resource method, or a data type.
+Applied to a data type accessor (field or property), a resource method, a resource parameter,
+or a data type.
 
-Used to suggest example value(s) for XML/JSON examples. As of Enunciate 2.3, the
+Used to suggest example value(s). As of Enunciate 2.3, the
 `@DocumentationExample` annotation also supports a _second_ value
 (e.g. `@DocumentationExample( value = "male", value2 = "female")`) that will be used if the
 example is used multiple times, such as in the case of arrays.
