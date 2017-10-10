@@ -434,6 +434,22 @@ void createPerson(Person person);
  void createPerson(Person person);
 ```
 
+#### `@pathExample` JavaDoc Tag
+
+(Since 2.10)
+
+Applied to a resource method. Used to provide a custom request path in the example.
+
+##### Example:
+
+```java
+/**
+ * @pathExample /persons?id=12345
+ */
+@GET
+Person getPerson(@QueryParam("id") String id);
+```
+
 #### `c.w.e.m.ReadOnly`
 
 As of Enunciate 2.10, applied to a data property. Used to mark a property as "read only".
