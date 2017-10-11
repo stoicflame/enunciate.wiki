@@ -135,9 +135,10 @@ The `@RequestHeaders` annotation was provided as a way to document request heade
 
 ```java
 @GET
-@RequestHeaders (
-  @RequestHeader( name = "X-Auth-Token", description = "The authentication token.")
-)
+@RequestHeaders ({
+  @RequestHeader( name = "X-Auth-Token", description = "The authentication token."),
+  @RequestHeader( name = "Host", description = "The host header.")
+})
 Person getPerson(@PathParam("id") String id);
 ```
 
@@ -149,7 +150,7 @@ Applied to a resource class or a resource method. Used to document the set of re
 
 ```java
 /**
- * @ResponseHeader X-Auth-Token The authentication token.
+ * @RequestHeader X-Auth-Token The authentication token.
  */
 @GET
 Person getPerson(@PathParam("id") String id);
