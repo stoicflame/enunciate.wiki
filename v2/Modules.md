@@ -31,7 +31,7 @@ module|description|coordinates
 [jackson](Module-Jackson)|Provides the model for the Jackson JSON API.|`com.webcohesion.enunciate:enunciate-jackson`
 [jackson1](Module-Jackson-1)|Provides the model for the Jackson 1 JSON API.|`com.webcohesion.enunciate:enunciate-jackson1`
 [jaxws](Module-JAXWS)|Provides the model for the JAX-WS API.|`com.webcohesion.enunciate:enunciate-jaxws`
-[jaxrs](Module JAXRS)|Provides the model for the JAX-RS API.|`com.webcohesion.enunciate:enunciate-jaxrs`
+[jaxrs](Module-JAXRS)|Provides the model for the JAX-RS API.|`com.webcohesion.enunciate:enunciate-jaxrs`
 [spring-web](Module-Spring-Web)|Provides the model for the Spring Web API.|`com.webcohesion.enunciate:enunciate-spring-web`
 
 #### Non-Provider Modules
