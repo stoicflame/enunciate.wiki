@@ -28,26 +28,26 @@ For more information about how to write your own module, see [[Custom Modules]].
 module|description|coordinates
 ------|-----------|-----------
 [jaxb](Module-JAXB)|Provides the model for the JAXB API.|`com.webcohesion.enunciate:enunciate-jaxb`
-[[jackson|Module Jackson]]|Provides the model for the Jackson JSON API.|`com.webcohesion.enunciate:enunciate-jackson`
-[[jackson1|Module Jackson 1]]|Provides the model for the Jackson 1 JSON API.|`com.webcohesion.enunciate:enunciate-jackson1`
-[[jaxws|Module JAXWS]]|Provides the model for the JAX-WS API.|`com.webcohesion.enunciate:enunciate-jaxws`
-[[jaxrs|Module JAXRS]]|Provides the model for the JAX-RS API.|`com.webcohesion.enunciate:enunciate-jaxrs`
-[[spring-web|Module Spring Web]]|Provides the model for the Spring Web API.|`com.webcohesion.enunciate:enunciate-spring-web`
+[jackson](Module-Jackson)|Provides the model for the Jackson JSON API.|`com.webcohesion.enunciate:enunciate-jackson`
+[jackson1](Module-Jackson-1)|Provides the model for the Jackson 1 JSON API.|`com.webcohesion.enunciate:enunciate-jackson1`
+[jaxws](Module-JAXWS)|Provides the model for the JAX-WS API.|`com.webcohesion.enunciate:enunciate-jaxws`
+[jaxrs](Module JAXRS)|Provides the model for the JAX-RS API.|`com.webcohesion.enunciate:enunciate-jaxrs`
+[spring-web](Module-Spring-Web)|Provides the model for the Spring Web API.|`com.webcohesion.enunciate:enunciate-spring-web`
 
 #### Non-Provider Modules
 
 module|description|coordinates
 ------|-----------|-----------
-[[c-xml-client|Module C XML]]|Generates the C/C++ XML client libraries.|`com.webcohesion.enunciate:enunciate-c-xml-client`
-[[csharp-xml-client|Module C Sharp XML]]|Generates the C# XML client libraries.|`com.webcohesion.enunciate:enunciate-csharp-xml-client`
-[[docs|Module Docs]]|Generates the API documentation.|`com.webcohesion.enunciate:enunciate-docs`
-[[java-xml-client|Module Java XML Client]]|Generates the Java XML client libraries.|`com.webcohesion.enunciate:enunciate-java-xml-client`
-[[java-json-client|Module Java JSON Client]]|Generates the Java JSON client libraries.|`com.webcohesion.enunciate:enunciate-java-json-client`
-[[javascript-client|Module JS Client]]|The JavaScript client library for JSON.|`com.webcohesion.enunciate:enunciate-javascript-client`
-[[gwt-json-overlay|Module GWT JSON Overlay]]|Generates the GWT JSON Overlays.|`com.webcohesion.enunciate:enunciate-gwt-json-overlay`
-[[obj-c-xml-client|Module Obj C XML]]|Generates the Objective-C XML client libraries.|`com.webcohesion.enunciate:enunciate-obj-c-xml-client`
-[[php-xml-client|Module PHP XML]]|Generates the PHP XML client libraries.|`com.webcohesion.enunciate:enunciate-php-xml-client`
-[[php-json-client|Module PHP JSON]]|Generates the PHP JSON client libraries.|`com.webcohesion.enunciate:enunciate-php-json-client`
-[[ruby-json-client|Module Ruby JSON]]|Generates the Ruby JSON client libraries.|`com.webcohesion.enunciate:enunciate-ruby-json-client`
-[[idl|Module IDL]]|Generates the XML Schemas and IDL files for the API.|`com.webcohesion.enunciate:enunciate-idl`
-[[swagger|Module Swagger]]|Builds the [Swagger UI](http://swagger.io/) for the project.|`com.webcohesion.enunciate:enunciate-swagger`
+[c-xml-client](Module-C-XML)|Generates the C/C++ XML client libraries.|`com.webcohesion.enunciate:enunciate-c-xml-client`
+[csharp-xml-client](Module-C-Sharp-XML)|Generates the C# XML client libraries.|`com.webcohesion.enunciate:enunciate-csharp-xml-client`
+[docs](Module-Docs)|Generates the API documentation.|`com.webcohesion.enunciate:enunciate-docs`
+[java-xml-client](Module-Java-XML-Client)|Generates the Java XML client libraries.|`com.webcohesion.enunciate:enunciate-java-xml-client`
+[java-json-client](Module-Java-JSON-Client)|Generates the Java JSON client libraries.|`com.webcohesion.enunciate:enunciate-java-json-client`
+[javascript-client](Module-JS-Client)|The JavaScript client library for JSON.|`com.webcohesion.enunciate:enunciate-javascript-client`
+[gwt-json-overlay](Module-GWT-JSON-Overlay)|Generates the GWT JSON Overlays.|`com.webcohesion.enunciate:enunciate-gwt-json-overlay`
+[obj-c-xml-client](Module-Obj-C-XML)|Generates the Objective-C XML client libraries.|`com.webcohesion.enunciate:enunciate-obj-c-xml-client`
+[php-xml-client](Module-PHP-XML)|Generates the PHP XML client libraries.|`com.webcohesion.enunciate:enunciate-php-xml-client`
+[php-json-client](Module-PHP-JSON)|Generates the PHP JSON client libraries.|`com.webcohesion.enunciate:enunciate-php-json-client`
+[ruby-json-client](Module-Ruby-JSON)|Generates the Ruby JSON client libraries.|`com.webcohesion.enunciate:enunciate-ruby-json-client`
+[idl](Module-IDL)|Generates the XML Schemas and IDL files for the API.|`com.webcohesion.enunciate:enunciate-idl`
+[swagger](Module-Swagger)|Builds the [Swagger UI](http://swagger.io/) for the project.|`com.webcohesion.enunciate:enunciate-swagger`
