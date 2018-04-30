@@ -15,6 +15,7 @@ attribute|description
 `disableExamples`|(Since 2.7) Whether to disable examples in the generated documentation. Default: `false`.
 `wrapRootValue`|(Since 2.9) Whether to wrap JSON examples with the Jackson "root value". Refer to the Jackson serialization config for more details. Default: `false`.
 `propertyNamingStrategy`|(Since 2.11) The alternate naming strategy to use for json properties. Currently only "CAMEL_CASE_TO_LOWER_CASE_WITH_UNDERSCORES" is supported.
+`propertiesAlphabetical`|(Since 2.11) Whether to sort JSON properties alphabetically. Default: false
 
 ### Elements
 
