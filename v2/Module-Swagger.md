@@ -27,7 +27,7 @@ Facet configuration for the module. See [[Facets]].
 
 ### Updating or Configuring Swagger UI
 
-Enunciate currently uses a static copy of [Swagger UI](https://github.com/swagger-api/swagger-ui) version 2.1.4.
+Enunciate currently uses a static copy of [Swagger UI](https://github.com/swagger-api/swagger-ui) version 2.2.10.
 
 Sometimes there is a need to provide a custom instance of the Swagger UI, such as to provide custom configuration
 of the `SwaggerUI` JavaScript object or to set up custom colors. To do so, download your own copy of Swagger UI,
