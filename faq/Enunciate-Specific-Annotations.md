@@ -315,6 +315,24 @@ class PersonResource {
 }
 ```
 
+#### `@resourceGroup` JavaDoc Tag
+
+(Since 2.12)
+
+Applied to a resource class or a resource method. Used to customize how resources are grouped in the documentation. See [[Module-JAXRS]].
+
+##### Example:
+
+```java
+/**
+ * @resourceGroup Person API
+ */
+@Path("/persons")
+class PersonResource {
+
+}
+```
+
 #### `c.w.e.m.rs.ResourceLabel`
 
 Applied to a resource class or a resource method. Used to customize how resources or resource methods are labeled in the generated documentation.
