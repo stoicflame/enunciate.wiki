@@ -476,6 +476,30 @@ As of Enunciate 2.10, applied to a data property. Used to mark a property as "re
 public String id;
 ```
 
+#### `c.w.e.m.Password`
+
+As of Enunciate 2.12, applied to a data property. Used to mark a property as being used to hold a password.
+
+##### Example:
+
+```java
+@com.webcohesion.enunciate.metadata.Password
+public String password;
+```
+
+#### `@password` JavaDoc Tag
+
+As of Enunciate 2.12, applied to a data property. Used to mark a property as being use to hold a password.
+
+##### Example:
+
+```java
+/**
+ * @password
+ */
+public String password;
+```
+
 ### Processor Directives
 
 #### `c.w.e.m.Ignore`
