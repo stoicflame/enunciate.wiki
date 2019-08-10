@@ -19,6 +19,7 @@ attribute|description
 `faviconUri`|The (absolute or relative) URI to the favicon for the generated documentation. Default is to have no favicon.
 `includeApplicationRoot`|Whether to include the application root in the generated documentation. Default: false. Since: Enunciate 2.4.
 `apiRelativePath`|The relative path from the docs to the API. By default, the API relative path will be calculated based on `docsSubdir`. Since: Enunciate 2.6.
+`includeDataTypesHomeIndex`|Whether to include the data types list on the index page. Default: true. Since: Enunciate 2.12.
 
 
 ### Elements
