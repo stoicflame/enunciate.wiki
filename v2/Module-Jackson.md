@@ -16,6 +16,7 @@ attribute|description
 `wrapRootValue`|(Since 2.9) Whether to wrap JSON examples with the Jackson "root value". Refer to the Jackson serialization config for more details. Default: `false`.
 `propertyNamingStrategy`|(Since 2.11) The alternate naming strategy to use for json properties. One of "CAMEL_CASE_TO_LOWER_CASE_WITH_UNDERSCORES", "PASCAL_CASE_TO_CAMEL_CASE", "LOWER_CASE".
 `propertiesAlphabetical`|(Since 2.11) Whether to sort JSON properties alphabetically. Default: false
+`beanValidationGroups`|(Since 2.13) Java bean validation groups.
 
 ### Elements
 
