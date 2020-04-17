@@ -28,3 +28,12 @@ The "package-conversions" subelement of the "gwt-json-overlay" element is used t
 #### `facets`
 
 Facet configuration for the module. See [[Facets]].
+
+#### `manifest`
+
+(Since 2.13.)
+
+A "manifest" element allows configuration of entries in the manifest of the generated jar.
+
+The "manifest" element allows multiple child elements "entry" that each support a "name" and a "value" pattern to configure the manifest entries.
+
