@@ -564,3 +564,35 @@ class MyJsonObject {
 
 }
 ```
+
+
+#### `c.w.e.m.json.JsonStringFormat`
+
+(Since 2.13)
+
+Applied to a parameter, field or property. Used to suggest to Enunciate the format of the string that is the value of the parameter, field, or property.
+
+
+##### Example:
+
+```java
+@JsonStringFormat("date")
+public LocalDate localDate;
+```
+
+#### `@jsonStringFormat` JavaDoc Tag
+
+(Since 2.13)
+
+Applied to a field or property. Used to suggest to Enunciate the format of the string that is the value of the field, or property.
+
+
+##### Example:
+
+```java
+/**
+ * @jsonStringFormat date
+ */
+public LocalDate localDate;
+```
+
