@@ -301,6 +301,24 @@ class Person {
 }
 ```
 
+#### `@jsonExampleOverride` JavaDoc Tag
+
+As of Enunciate 2.13, applied to a data type accessor (field or property) or data type,
+used to completely override the JSON example used in the documentation.
+
+##### Example:
+
+```java
+class SomeClass {
+
+  /**
+   * @jsonExampleOverride [{"enum" : { "string" : "string" } }]
+   */
+  public List<Map<SomeEnumType, Map<String, String>>> someField;
+
+}
+```
+
 #### `c.w.e.m.rs.ResourceGroup`
 
 Applied to a resource class or a resource method. Used to customize how resources are grouped in the documentation. See [[Module-JAXRS]].
