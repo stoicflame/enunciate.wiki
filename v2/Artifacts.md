@@ -6,19 +6,19 @@ When the Enunciate engine is invoked, it generates a set of artifacts. The follo
 
 artifact id|module|description
 -----------|------|-----------
-`docs`|[[docs|Module Docs]]|The directory that contains the generated API documentation.
-`java.xml.client.library`|[[java-xml-client|Module Java XML Client]]|The Java client library for XML.
-`java.json.client.library`|[[java-json-client|Module Java JSON Client]]|The Java client library for JSON.
-`js.client.library`|[[javascript-client|Module JS Client]]|The JavaScript client library for JSON.
-`c.xml.client.library`|[[c|Module C XML]]|The C/C++ client library for XML.
-`objc.xml.client.library`|[[obj-c|Module Obj C XML]]|The Objective C client library for XML.
-`ruby.json.client.library`|[[ruby|Module Ruby JSON]]|The Ruby client library for JSON.
-`csharp.xml.client.library`|[[csharp|Module C Sharp XML]]||The C# client library for XML.
-`php.json.client.library`|[[php|Module PHP JSON]]|The PHP client library for JSON.
-`php.xml.client.library`|[[php|Module PHP XML]]|The PHP client library.
-`[nsprefix].wsdl`|[[idl|Module IDL]]|The WSDL file for the namespace identified by the prefix [nsprefix].
-`[nsprefix].xsd`|[[idl|Module IDL]]|The XML-Schema file for the namespace identified by the prefix [nsprefix].
-`application.wadl`|[[idl|Module IDL]]|The WADL descriptor for the application.
-`jaxb-context-classes.list`|[[jaxb|Module JAXB]]|The list of JAXB context classes for the application. See [[Enunciate Runtime Utilities]].
-`jaxrs-resource-classes.list`|[[jaxrs|Module JAXRS]]|The list of JAX-RS resources classes for the application. See [[Enunciate Runtime Utilities]].
-`jaxb-context-classes.list`|[[jaxrs|Module JAXRS]]|The list of JAX-RS context classes for the application. See [[Enunciate Runtime Utilities]].
+`docs`|docs|The directory that contains the generated API documentation.
+`java.xml.client.library`|java-xml-client|The Java client library for XML.
+`java.json.client.library`|java-json-client|The Java client library for JSON.
+`js.client.library`|javascript-client|The JavaScript client library for JSON.
+`c.xml.client.library`|c|The C/C++ client library for XML.
+`objc.xml.client.library`|obj-c]|The Objective C client library for XML.
+`ruby.json.client.library`|ruby|The Ruby client library for JSON.
+`csharp.xml.client.library`|csharp|The C# client library for XML.
+`php.json.client.library`|php|The PHP client library for JSON.
+`php.xml.client.library`|php|The PHP client library.
+`[nsprefix].wsdl`|idl|The WSDL file for the namespace identified by the prefix [nsprefix].
+`[nsprefix].xsd`|idl|The XML-Schema file for the namespace identified by the prefix [nsprefix].
+`application.wadl`|idl|The WADL descriptor for the application.
+`jaxb-context-classes.list`|jaxb|The list of JAXB context classes for the application. See [[Enunciate Runtime Utilities]].
+`jaxrs-resource-classes.list`|jaxrs|The list of JAX-RS resources classes for the application. See [[Enunciate Runtime Utilities]].
+`jaxb-context-classes.list`|jaxrs|The list of JAX-RS context classes for the application. See [[Enunciate Runtime Utilities]].
