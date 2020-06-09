@@ -98,6 +98,7 @@ target|String|javac -target version parameter; defaults to the "target" of the m
 encoding|String|javac -encoding parameter; defaults to the encoding of the project.
 sourcepathIncludes|list of 'spec'|The list of dependencies on which Enunciate should attempt to lookup their sources for inclusion in the source path. By default, dependencies with the same groupId as the current project will be included. Each 'spec' element supports a 'groupId' and an (optional) 'artifactId' element.
 sourcepathExcludes|list of 'spec'|The list of dependencies on which Enunciate should NOT attempt to lookup their sources for inclusion in the source path. By default, dependencies with the same groupId as the current project will be included. Each 'spec' element supports a 'groupId' and an (optional) 'artifactId' element.
+skipEnunciate|boolean|Hook to skip Enunciate documentation generation based on parameter. Also honored is the `enunciate.skip` global property.
 
 
 #### Example
