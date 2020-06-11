@@ -36,3 +36,5 @@ In such a case, the annotation/JavaDoc either needs to be moved to the property
 can be done by applying the relevant serialization annotation (e.g. `@JsonProperty`,
 `@XmlElement`) or by applying a more global annotation (e.g. `@JsonAutoDetect`,
 `@XmlAccessorType`).
+
+If the class is annotated with Lombok annotations such as @Data, @Getters, and/or @Setters, adding the enunciate-lombok dependency as described in the [Lombok FAQ page](https://github.com/stoicflame/enunciate/wiki/Lombok) would allow the JavaDocs applied to _fields_ be "seen" by Enunciate.
