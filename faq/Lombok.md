@@ -1,6 +1,6 @@
 # Lombok Support
 
-It is possible to integrate Enunciate with [Project Lombok](https://projectlombok.org/).
+It is possible to integrate Enunciate with [Project Lombok](https://projectlombok.org/). This support includes allowing Enunciate to detect JavaDocs on fields that are Lombok annotated.
 
 ## Enunciate 2.7+
 
