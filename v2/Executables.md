@@ -35,7 +35,7 @@ The following example illustrates the `assemble` goal, presumably applied to a p
 <plugin>
   <groupId>com.webcohesion.enunciate</groupId>
   <artifactId>enunciate-maven-plugin</artifactId>
-  <version>2.13.1</version>
+  <version>2.13.2</version>
 
   <configuration>
     ...
@@ -63,7 +63,7 @@ The following example illustrates the `assemble` goal, presumably applied to a p
 <plugin>
   <groupId>com.webcohesion.enunciate</groupId>
   <artifactId>enunciate-maven-plugin</artifactId>
-  <version>2.13.1</version>
+  <version>2.13.2</version>
   <executions>
     <execution>
       <goals>
@@ -119,7 +119,7 @@ The following is a pom for the enunciate application. The Java XML client librar
       <plugin>
         <groupId>com.webcohesion.enunciate</groupId>
         <artifactId>enunciate-maven-plugin</artifactId>
-        <version>2.13.1</version>
+        <version>2.13.2</version>
         <configuration>
           <exports>
             <java.xml.client.library.binaries>client.jar</java.xml.client.library.binaries>
