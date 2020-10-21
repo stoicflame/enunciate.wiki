@@ -17,7 +17,7 @@ attribute|description
 `javadocTagHandling`|The "javadocTagHandling" attribute is used to specify the handling of JavaDoc tags. It must be either "OFF" or the FQN of an instance of net.sf.jelly.apt.util.JavaDocTagHandler
 `disableResourceLinks`|The "disableResourceLinks" attribute is used to determine whether to disable the new window links to the resources. Default: false.
 `faviconUri`|The (absolute or relative) URI to the favicon for the generated documentation. Default is to have no favicon.
-`includeApplicationRoot`|Whether to include the application root in the generated documentation. Default: false. Since: Enunciate 2.4.
+`includeApplicationPath`|Whether to include the application path in the generated documentation. Default: false. Since: Enunciate 2.4.
 `apiRelativePath`|The relative path from the docs to the API. By default, the API relative path will be calculated based on `docsSubdir`. Since: Enunciate 2.6.
 `includeDataTypesHomeIndex`|Whether to include the data types list on the index page. Default: true. Since: Enunciate 2.12.
 
