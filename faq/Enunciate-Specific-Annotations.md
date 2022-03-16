@@ -614,3 +614,18 @@ Applied to a field or property. Used to suggest to Enunciate the format of the s
 public LocalDate localDate;
 ```
 
+#### `c.w.e.m.swagger.OperationId`
+
+(Since 2.14)
+
+Applied to a resouce method. Used to specify the operation id in the Swagger output.
+
+
+##### Example:
+
+```java
+@OperationId("myOperation")
+public void myOperation() {}
+```
+
+
