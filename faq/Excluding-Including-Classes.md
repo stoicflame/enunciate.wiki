@@ -44,6 +44,20 @@ Java source files are to be included in the compilation. For more information, s
 </enunciate>
 ```
 
+Note that includes take precedence over excludes:
+
+```xml
+<enunciate ...>
+  ...
+  <api-classes>
+    <include pattern="com.mycompany.**"/>
+    <exclude pattern="com.mycompany.ExceptThisClass"/>
+    <!-- ^^^ Does NOT work ^^^ -->
+  </api-classes>
+  ...
+</enunciate>
+```
+
 ### Annotations
 
 You can annotate your class with `@com.webcohesion.enunciate.metadata.Ignore`. The
