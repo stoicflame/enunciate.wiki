@@ -536,6 +536,18 @@ As of Enunciate 2.12, applied to a data property. Used to mark a property as bei
 public String password;
 ```
 
+#### `c.w.e.m.AllowedValues`
+
+As of Enunciate 2.15, applied to a data property or a request parameter. Used to document specific string values to a given enum subset.
+
+##### Example:
+
+```java
+@com.webcohesion.enunciate.metadata.AllowedValues(Ops.class)
+public String ops;
+```
+
+
 ### Processor Directives
 
 #### `c.w.e.m.Ignore`
