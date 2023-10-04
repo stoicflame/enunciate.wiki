@@ -44,7 +44,7 @@ After having defined our service interfaces, we create our implementation classe
 
 In order for our code to be identified as a Web service API, we need to apply some metadata in the form of Java annotations. We'll start by defining an XML REST API using [JAX-RS](https://jax-rs-spec.java.net/) annotations. Our objects will be converted to XML using [JAXB](https://jaxb.java.net/).
 
-A JAX-RS endpoint is identified by mapping it's implementation to an URI path using the `@javax.ws.rs.Path` annotation. We'll apply the `PersonaServiceImpl` endpoint implementation to the "/persona" path and the `SocialGroupServiceImpl` to the "/group" path.
+A JAX-RS endpoint is identified by mapping it's implementation to an URI path using the `@jakarta.ws.rs.Path` annotation. We'll apply the `PersonaServiceImpl` endpoint implementation to the "/persona" path and the `SocialGroupServiceImpl` to the "/group" path.
 
 Then, using JAX-RS, we map each method to an HTTP operation and, optionally, to a subpath. We decide to apply method-level metadata on the interface that defines the method. (Note that using interfaces isn't strictly necessary, but it may be convenient to do so if and/or when we apply some AOP or dependency injection.)
 

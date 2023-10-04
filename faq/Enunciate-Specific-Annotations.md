@@ -73,7 +73,7 @@ Person readPerson(@PathParam("id") String id);
 
 #### `c.w.e.m.rs.TypeHint`
 
-Applied to a resource method or resource parameter. Enunciate might not be able to determine the structure of the request and/or response body from the method signature. (For example, some JAX-RS methods may return `javax.ws.rs.core.Response`.) The `TypeHint` annotation is used to give Enunciate a hint about what is to be returned or consumed.
+Applied to a resource method or resource parameter. Enunciate might not be able to determine the structure of the request and/or response body from the method signature. (For example, some JAX-RS methods may return `jakarta.ws.rs.core.Response`.) The `TypeHint` annotation is used to give Enunciate a hint about what is to be returned or consumed.
 
 ##### Example:
 
@@ -95,7 +95,7 @@ Person updatePerson(@TypeHint(Person.class) InputStream data);
 
 #### `@returnWrapped` JavaDoc Tag
 
-Applied to a resource method. Enunciate might not be able to determine the structure of the response body from the method signature. (For example, some JAX-RS methods may return `javax.ws.rs.core.Response`.) The `@returnWrapped` JavaDoc tag is used to give Enunciate a hint about what is to be returned. Originally defined by [jax-doclets](http://fromage.github.io/jax-doclets/docs/0.10.0/html/#d0e538).
+Applied to a resource method. Enunciate might not be able to determine the structure of the response body from the method signature. (For example, some JAX-RS methods may return `jakarta.ws.rs.core.Response`.) The `@returnWrapped` JavaDoc tag is used to give Enunciate a hint about what is to be returned. Originally defined by [jax-doclets](http://fromage.github.io/jax-doclets/docs/0.10.0/html/#d0e538).
 
 ##### Example:
 

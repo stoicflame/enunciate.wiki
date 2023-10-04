@@ -58,7 +58,7 @@ The namespace for the JAXB data types in the following package (defined by `pack
 )
 package com.webcohesion.enunciate.rt;
 
-import javax.xml.bind.annotation.XmlSchema;
+import jakarta.xml.bind.annotation.XmlSchema;
 ```
 
 
@@ -66,7 +66,7 @@ import javax.xml.bind.annotation.XmlSchema;
 
 You can assign the prefix either by using annotations or my using the Enunciate configuration file.
 
-To use annotations, the prefix can be specified at the package level with a `package-info.java` file and the `@javax.xml.bind.annotation.XmlSchema` annotation. The following annotation at the package-level will assign the prefix "services" to the namespace "http://api.mycompany.com/v1/services" and the prefix "data" to the namespace "http://api.mycompany.com/v1/data":
+To use annotations, the prefix can be specified at the package level with a `package-info.java` file and the `@jakarta.xml.bind.annotation.XmlSchema` annotation. The following annotation at the package-level will assign the prefix "services" to the namespace "http://api.mycompany.com/v1/services" and the prefix "data" to the namespace "http://api.mycompany.com/v1/data":
 
 ```java
 @XmlSchema (

@@ -32,7 +32,7 @@ Here's a sample `web.xml` file that uses Resteasy to leverage the `EnunciateAppl
       org.jboss.resteasy.plugins.server.servlet.FilterDispatcher
     </filter-class>
     <init-param>
-      <param-name>javax.ws.rs.Application</param-name>
+      <param-name>jakarta.ws.rs.Application</param-name>
       <param-value>com.webcohesion.enunciate.rt.EnunciateApplication</param-value>
     </init-param>
   </filter>
