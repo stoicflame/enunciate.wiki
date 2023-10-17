@@ -17,7 +17,7 @@ Instead of attaching the client-side artifacts to the project, a better solution
       <plugin>
         <groupId>com.webcohesion.enunciate</groupId>
         <artifactId>enunciate-maven-plugin</artifactId>
-        <version>2.17.0</version>
+        <version>2.17.1</version>
         <executions>
           <execution>
             <!-- the standard "assemble" goal -->
