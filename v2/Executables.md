@@ -170,8 +170,6 @@ classpathRef|The reference to the classpath to use to Enunciate (used to find mo
 javacSourceVersion|javac -source version parameter|No
 javacTargetVersion|javac -target version parameter|No
 compileDebugInfo|Whether to compile with debug info.|No; defaults to true.
-verbose|Whether to print verbose output.|No
-debug|Whether to print very verbose (debug-level) output.|No
 
 #### Nested Elements
 
