@@ -1,5 +1,7 @@
 # Jackson 1 Module
 
+### Support for the Jackson 1 was removed in Enunciate 2.16.
+
 The Jackson 1 module processes all the Java data types that can be (de)serialized to/from XML using Jackson 1. The Jackson 1 module creates the model that is used to generate all the JSON-based documentation for the API.
 
 ## Configuration

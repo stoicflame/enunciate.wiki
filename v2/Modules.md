@@ -29,7 +29,7 @@ module|description|coordinates
 ------|-----------|-----------
 [jaxb](Module-JAXB)|Provides the model for the JAXB API.|`com.webcohesion.enunciate:enunciate-jaxb`
 [jackson](Module-Jackson)|Provides the model for the Jackson JSON API.|`com.webcohesion.enunciate:enunciate-jackson`
-[jackson1](Module-Jackson-1)|Provides the model for the Jackson 1 JSON API.|`com.webcohesion.enunciate:enunciate-jackson1`
+[jackson1](Module-Jackson-1)|~~Provides the model for the Jackson 1 JSON API.|`com.webcohesion.enunciate:enunciate-jackson1`~~ (Removed since Enunciate 2.16.)
 [jaxws](Module-JAXWS)|Provides the model for the JAX-WS API.|`com.webcohesion.enunciate:enunciate-jaxws`
 [jaxrs](Module-JAXRS)|Provides the model for the JAX-RS API.|`com.webcohesion.enunciate:enunciate-jaxrs`
 [spring-web](Module-Spring-Web)|Provides the model for the Spring Web API.|`com.webcohesion.enunciate:enunciate-spring-web`
