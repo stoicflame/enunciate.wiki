@@ -46,3 +46,14 @@ The "examples" subelement of the "jackson" element is used to declare external d
 
 * The "type" attribute specifies documentation type for which to provide an example.
 * The "example" attribute specifies the text of the documentation example.
+
+#### `type-format`
+
+(As of 2.18.)
+
+The "type-format" subelement of the "jackson" element is used to declare JSON type formats of specific classes. These "type-format" elements support the following attributes:
+
+* The "class" attribute specifies the fully-qualified class name of the class.
+* The "format" attribute specifies JSON format of the class.
+
+
