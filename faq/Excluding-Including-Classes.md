@@ -44,14 +44,14 @@ Java source files are to be included in the compilation. For more information, s
 </enunciate>
 ```
 
-Note that includes take precedence over excludes:
+Note that excludes take precedence over includes:
 
 ```xml
 <enunciate ...>
   ...
   <api-classes>
-    <include pattern="com.mycompany.**"/>
-    <exclude pattern="com.mycompany.ExceptThisClass"/>
+    <exclude pattern="com.mycompany.**"/>
+    <include pattern="com.mycompany.ExceptThisClass"/>
     <!-- ^^^ Does NOT work ^^^ -->
   </api-classes>
   ...
