@@ -269,6 +269,10 @@ class Person {
 
 Applied to a data type accessor (field or property) or a data type. Used to suggest an example value for XML/JSON examples.
 
+As of Enunciate 2.19, if the value starts with "classpath:", it will be interpreted as a reference to a text file on the classpath.
+
+As of Enunciate 2.19, if the value starts with "file:", it will be interpreted as a reference to a text file on the file system.
+
 ##### Example:
 
 ```java
@@ -305,6 +309,11 @@ class Person {
 
 As of Enunciate 2.13, applied to a data type accessor (field or property) or data type,
 used to completely override the JSON example used in the documentation.
+
+As of Enunciate 2.19, if the value starts with "classpath:", it will be interpreted as a reference to a text file on the classpath.
+
+As of Enunciate 2.19, if the value starts with "file:", it will be interpreted as a reference to a text file on the file system.
+
 
 ##### Example:
 
