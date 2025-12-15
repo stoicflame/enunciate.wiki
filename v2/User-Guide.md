@@ -19,13 +19,13 @@ See [[Modules]] for more information about Enunciate modules, including informat
 
 ## Configuration
 
-Configuration for the Enunciate engine (including any of its modules) is done in a single XML file that conforms to [this schema](http://enunciate.webcohesion.com/schemas/enunciate-2.18.0.xsd). The configuration is defined by a top-level `<enunciate>` element.
+Configuration for the Enunciate engine (including any of its modules) is done in a single XML file that conforms to [this schema](http://enunciate.webcohesion.com/schemas/enunciate-2.19.0.xsd). The configuration is defined by a top-level `<enunciate>` element.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <enunciate
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xsi:noNamespaceSchemaLocation="http://enunciate.webcohesion.com/schemas/enunciate-2.18.0.xsd">
+  xsi:noNamespaceSchemaLocation="http://enunciate.webcohesion.com/schemas/enunciate-2.19.0.xsd">
 ...
 </enunciate>
 ```
