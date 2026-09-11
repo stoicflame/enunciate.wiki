@@ -11,7 +11,7 @@ artifact id|module|description
 `java.json.client.library`|java-json-client|The Java client library for JSON.
 `js.client.library`|javascript-client|The JavaScript client library for JSON.
 `c.xml.client.library`|c|The C/C++ client library for XML.
-`objc.xml.client.library`|obj-c]|The Objective C client library for XML.
+`objc.xml.client.library`|obj-c|**Removed in 2.20.0.** The Objective C client library for XML.
 `ruby.json.client.library`|ruby|The Ruby client library for JSON.
 `csharp.xml.client.library`|csharp|The C# client library for XML.
 `php.json.client.library`|php|The PHP client library for JSON.

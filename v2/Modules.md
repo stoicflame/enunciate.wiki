@@ -45,7 +45,7 @@ module|description|coordinates
 [java-json-client](Module-Java-JSON-Client)|Generates the Java JSON client libraries.|`com.webcohesion.enunciate:enunciate-java-json-client`
 [javascript-client](Module-JS-Client)|The JavaScript client library for JSON.|`com.webcohesion.enunciate:enunciate-javascript-client`
 [gwt-json-overlay](Module-GWT-JSON-Overlay)|Generates the GWT JSON Overlays.|`com.webcohesion.enunciate:enunciate-gwt-json-overlay`
-[obj-c-xml-client](Module-Obj-C-XML)|Generates the Objective-C XML client libraries.|`com.webcohesion.enunciate:enunciate-obj-c-xml-client`
+[obj-c-xml-client](Module-Obj-C-XML)|**Removed in 2.20.0.** Generates the Objective-C XML client libraries.|`com.webcohesion.enunciate:enunciate-obj-c-xml-client`
 [php-xml-client](Module-PHP-XML)|Generates the PHP XML client libraries.|`com.webcohesion.enunciate:enunciate-php-xml-client`
 [php-json-client](Module-PHP-JSON)|Generates the PHP JSON client libraries.|`com.webcohesion.enunciate:enunciate-php-json-client`
 [ruby-json-client](Module-Ruby-JSON)|Generates the Ruby JSON client libraries.|`com.webcohesion.enunciate:enunciate-ruby-json-client`

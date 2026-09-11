@@ -1,3 +1,5 @@
+**Note: The Objective C XML module was removed in Enunciate 2.20.0 and is no longer available. The documentation below is retained for reference by projects still on 2.19.0 or earlier.**
+
 # Objective C XML Module
 
 The Objective C XML module generates Objective C data structures and (de)serialization functions that can be used in conjunction with [libxml2](http://xmlsoft.org/) to (de)serialize the resources as they are represented as XML data.
