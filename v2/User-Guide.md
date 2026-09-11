@@ -149,6 +149,37 @@ The `styles` element is used to configure styles that can be applied to specific
 
 The `namespaces` element is used to define the prefixes for your namespaces. For more information, see [[Custom Namespace Prefixes]].
 
+#### `media-types`
+
+(Since 2.20) The `media-types` element is used to tell Enunciate something about the media types that your API
+produces and consumes that it can't infer on its own. For now, that means declaring whether the payload of a
+media type is opaque binary data, which Enunciate documents as `type: string, format: binary` in the generated
+OpenAPI document.
+
+Enunciate infers this from the media type itself: `application/octet-stream`, `application/pdf`, and the `image`,
+`audio`, `video` and `font` types (among others) are considered binary, while anything carrying a structured
+syntax suffix such as `+json` or `+xml` is not, and neither are wildcards. Use the `media-type` element to
+declare a media type that Enunciate doesn't recognize as binary, or to turn off the inference for one that it
+does:
+
+```xml
+<enunciate>
+  ...
+  <media-types>
+    <media-type name="application/vnd.mycompany.thing"/>
+    <media-type name="application/octet-stream" binary="false"/>
+  </media-types>
+  ...
+</enunciate>
+```
+
+The `media-type` element supports the following attributes:
+
+attribute|description
+---------|-----------
+`name`|The media type, e.g. "application/octet-stream". Required.
+`binary`|Whether the payload of this media type is to be documented as opaque binary data. Default: `true`.
+
 #### `modules`
 
 The `modules` element contains the configuration of each module. For more information, see [[Modules]].
