@@ -25,7 +25,7 @@ groupId|artifactId|modules included
 `com.webcohesion.enunciate`|`enunciate-maven-plugin`|all modules
 `com.webcohesion.enunciate`|`enunciate-slim-maven-plugin`|no modules
 
-For each plugin, there are different goals available to run Enunciate: `assemble` and `docs`. The only effective difference between the two goals are the default configuration settings. The `assemble` goal is tailored for `war` packaging; the `docs` goal is used for other types of packaging and requires you to provide the `docsDir`. The `docs` goal can also be used in conjunction with the `maven-site-plugin` to integrate it into the project reporting.
+For each plugin, there are different goals available to run Enunciate: `assemble` and `docs`. The only effective difference between the two goals are the default configuration settings. The `assemble` goal is tailored for `war` packaging; the `docs` goal is used for other types of packaging and requires you to provide the `docsDir`. The `docs` goal can also be used in conjunction with the `maven-site-plugin` to integrate it into the project reporting. As of Enunciate 2.21.0, the plugins require Maven 3.9.0 or later, and site reporting requires `maven-site-plugin` 3.21.0 or later (the default on Maven 3.10+; on Maven 3.9.x, pin the site plugin's version in your POM).
 
 #### Assemble Goal Example
 
@@ -35,7 +35,7 @@ The following example illustrates the `assemble` goal, presumably applied to a p
 <plugin>
   <groupId>com.webcohesion.enunciate</groupId>
   <artifactId>enunciate-maven-plugin</artifactId>
-  <version>2.20.1</version>
+  <version>2.21.0</version>
 
   <configuration>
     ...
@@ -63,7 +63,7 @@ The following example illustrates the `assemble` goal, presumably applied to a p
 <plugin>
   <groupId>com.webcohesion.enunciate</groupId>
   <artifactId>enunciate-maven-plugin</artifactId>
-  <version>2.20.1</version>
+  <version>2.21.0</version>
   <executions>
     <execution>
       <goals>
@@ -119,7 +119,7 @@ The following is a pom for the enunciate application. The Java XML client librar
       <plugin>
         <groupId>com.webcohesion.enunciate</groupId>
         <artifactId>enunciate-maven-plugin</artifactId>
-        <version>2.20.1</version>
+        <version>2.21.0</version>
         <configuration>
           <exports>
             <java.xml.client.library.binaries>client.jar</java.xml.client.library.binaries>

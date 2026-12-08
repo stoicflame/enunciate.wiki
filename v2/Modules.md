@@ -14,7 +14,7 @@ To disable a module, set `disabled="true"` on the module configuration in the En
 <?xml version="1.0" encoding="UTF-8"?>
 <enunciate
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    xsi:noNamespaceSchemaLocation="http://enunciate.webcohesion.com/schemas/enunciate-2.20.0.xsd">
+    xsi:noNamespaceSchemaLocation="http://enunciate.webcohesion.com/schemas/enunciate-2.21.0.xsd">
   <modules>
     <gwt-json-overlay disabled="true"/>
   </modules>

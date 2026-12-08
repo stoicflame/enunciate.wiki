@@ -36,7 +36,7 @@ and `sourcepath-excludes` elements of the plugin configuration:
       <plugin>
         <groupId>com.webcohesion.enunciate</groupId>
         <artifactId>enunciate-maven-plugin</artifactId>
-        <version>2.20.1</version>
+        <version>2.21.0</version>
         <configuration>
           <sourcepath-includes>
             <sourcepath-include>
